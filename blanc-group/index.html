@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Blanc Group · Ακίνητα στην Αθήνα, τα Νότια Προάστια &amp; τις Κυκλάδες</title>
 <meta name="description" content="Blanc Group Real Estate — αγορά, πώληση και ενοικίαση κατοικιών, βιλών, οικοπέδων και επαγγελματικών ακινήτων στην Αθήνα και τα ελληνικά νησιά. Δωρεάν online εκτίμηση ακινήτου.">
+<meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#F6F3EE">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Blanc Group · Real Estate">
@@ -358,6 +359,8 @@ input[type=range]{width:100%;accent-color:var(--ink)}
 .wa:hover{transform:scale(1.08)}
 .wa svg{width:30px;height:30px}
 .mbar{display:none}
+.concept{position:fixed;left:20px;bottom:24px;z-index:60;background:rgba(20,19,15,.82);color:#F6F3EE;backdrop-filter:blur(10px);font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:.55rem .9rem;border-radius:999px;display:flex;gap:.5rem;align-items:center}
+.concept i{width:7px;height:7px;border-radius:50%;background:var(--sand-2)}
 .toast{position:fixed;left:50%;bottom:30px;transform:translate(-50%,40px);opacity:0;visibility:hidden;z-index:200;background:var(--ink);color:var(--blanc);padding:1rem 1.4rem;border-radius:14px;font-weight:600;font-size:.92rem;transition:transform .5s var(--ease),opacity .4s,visibility .4s;display:flex;gap:.7rem;align-items:center;box-shadow:var(--shadow)}
 .toast.show{transform:translate(-50%,0);opacity:1;visibility:visible}
 .toast svg{width:20px;height:20px;color:var(--sand-2)}
@@ -745,11 +748,12 @@ input[type=range]{width:100%;accent-color:var(--ink)}
       <div><h5 data-i18n="nav.contact">Επικοινωνία</h5><ul><li><a href="tel:+302102824999">+30 210 28 24 999</a></li><li><a href="mailto:contact@blancgroup.gr">contact@blancgroup.gr</a></li><li data-i18n="c.addr">Ακακιών 52, Μαρούσι 151 25</li><li><a href="https://www.facebook.com/people/Blanc-Group-Real-Estate/61566338857827/" target="_blank" rel="noopener">Facebook</a></li></ul></div>
     </div>
     <div class="foot-big">BLANC</div>
-    <div class="foot-bottom"><span>© <span id="yr"></span> Blanc Group Real Estate</span><span data-i18n="ft.legal">Πολιτική απορρήτου · Όροι χρήσης · Cookies</span></div>
+    <div class="foot-bottom"><span>© <span id="yr"></span> Blanc Group Real Estate · <span data-i18n="ft.concept">Concept πρόταση — όχι το επίσημο site</span></span><span data-i18n="ft.legal">Πολιτική απορρήτου · Όροι χρήσης · Cookies</span></div>
   </div>
 </footer>
 
 <!-- Floating & overlays -->
+<div class="concept hide-m" data-i18n-html="concept"><i></i>Concept · Πρόταση νέου site</div>
 <a class="wa" href="https://wa.me/302102824999" target="_blank" rel="noopener" aria-label="WhatsApp"><svg><use href="#i-wa"/></svg></a>
 <nav class="mbar">
   <a href="tel:+302102824999"><svg><use href="#i-phone"/></svg><span data-i18n="t.call">Κλήση</span></a>
@@ -881,7 +885,7 @@ const T = {
   'c.formt':'Send us a message','c.i1':'I want to buy','c.i2':'I want to sell','c.i3':'I want to rent','c.i4':'Golden Visa','c.name':'Full name','c.phone':'Phone','c.msg':'Message','c.msgph':'Area, budget, size, timeline…',
   'c.gdpr':'I agree to the processing of my data in line with the Privacy Policy (GDPR).','c.send':'Send',
   'ft.about':'Real estate agency based in Marousi. Sales and lettings of homes, land and commercial property in Athens and the islands.','ft.news':'New listings in your inbox','ft.sub':'Subscribe →','ft.land':'Land','ft.comm':'Commercial','ft.pm':'Property management','ft.team':'The team','ft.legal':'Privacy · Terms · Cookies',
-  'm.appt':'Book','fav.t':'Favourites','fav.cta':'Ask about your favourites','fav.empty':'Tap ♥ on any property to save it here.',
+  'm.appt':'Book','concept':'<i></i>Concept · New website proposal','ft.concept':'Concept proposal — not the official site','fav.t':'Favourites','fav.cta':'Ask about your favourites','fav.empty':'Tap ♥ on any property to save it here.',
   'card.photos':'photos','card.month':'/ month','results':'properties','none':'No properties match these filters. Try widening your search — or tell us what you need and we’ll find it off-market.',
   'm.overview':'Overview','m.beds':'Bedrooms','m.baths':'Bathrooms','m.size':'Size','m.year':'Built','m.energy':'Energy class','m.book':'Book a viewing','m.when':'Pick a day','m.req':'Request viewing',
   'm.calc':'Mortgage calculator','m.down':'Down payment','m.years':'Term','m.rate':'Rate','m.monthly':'Est. monthly','m.share':'Share','m.yrs':'yrs',
