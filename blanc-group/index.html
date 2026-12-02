@@ -1,0 +1,1134 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Blanc Group · Ακίνητα στην Αθήνα, τα Νότια Προάστια &amp; τις Κυκλάδες</title>
+<meta name="description" content="Blanc Group Real Estate — αγορά, πώληση και ενοικίαση κατοικιών, βιλών, οικοπέδων και επαγγελματικών ακινήτων στην Αθήνα και τα ελληνικά νησιά. Δωρεάν online εκτίμηση ακινήτου.">
+<meta name="theme-color" content="#F6F3EE">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Blanc Group · Real Estate">
+<meta property="og:description" content="Ακίνητα στην Αθήνα, τα Νότια Προάστια και τις Κυκλάδες. Αγορά · Πώληση · Ενοικίαση · Golden Visa.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1200&q=80">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Display:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "RealEstateAgent",
+  "name": "Blanc Group Real Estate",
+  "url": "https://www.blancgroup.gr",
+  "telephone": "+302102824999",
+  "email": "contact@blancgroup.gr",
+  "address": {"@type": "PostalAddress","streetAddress": "Ακακιών 52","addressLocality": "Μαρούσι","addressRegion": "Αττική","addressCountry": "GR"},
+  "areaServed": ["Αθήνα","Νότια Προάστια","Βόρεια Προάστια","Κυκλάδες"],
+  "employee": [
+    {"@type":"Person","name":"Stefanos Tsalos","jobTitle":"Managing Director"},
+    {"@type":"Person","name":"Aggelos Papamikros","jobTitle":"Real Estate Advisor"}
+  ]
+}
+</script>
+<style>
+:root{
+  --blanc:#F6F3EE; --paper:#FBFAF7; --ink:#14130F; --ink-2:#3A3832; --mute:#8A857B;
+  --line:rgba(20,19,15,.10); --sand:#B8976A; --sand-2:#D9C3A0; --sea:#1E3A4C;
+  --radius:18px; --shadow:0 30px 60px -30px rgba(20,19,15,.35);
+  --serif:'Noto Serif Display', Georgia, serif; --sans:'Manrope', system-ui, -apple-system, Segoe UI, sans-serif;
+  --ease:cubic-bezier(.2,.7,.1,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--blanc);color:var(--ink);-webkit-font-smoothing:antialiased;line-height:1.55;overflow-x:hidden}
+img{display:block;max-width:100%}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1320px,92vw);margin-inline:auto}
+.eyebrow{font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--sand);font-weight:600}
+.h-display{font-family:var(--serif);font-weight:300;letter-spacing:-.02em;line-height:1.02}
+.h-display em{font-style:italic;color:var(--sand)}
+.btn{display:inline-flex;align-items:center;gap:.6rem;padding:.95rem 1.5rem;border-radius:999px;font-weight:600;font-size:.92rem;transition:transform .3s var(--ease),background .3s,color .3s,box-shadow .3s;white-space:nowrap}
+.btn-dark{background:var(--ink);color:var(--blanc)}
+.btn-dark:hover{background:var(--sea);transform:translateY(-2px)}
+.btn-light{background:var(--paper);color:var(--ink);border:1px solid var(--line)}
+.btn-light:hover{border-color:var(--ink)}
+.btn-sand{background:var(--sand);color:#fff}
+.btn-sand:hover{background:#a7855a;transform:translateY(-2px)}
+.btn svg{width:18px;height:18px}
+
+/* NAV */
+.nav{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .4s,backdrop-filter .4s,border-color .4s;border-bottom:1px solid transparent}
+.nav.scrolled{background:rgba(246,243,238,.82);backdrop-filter:blur(18px) saturate(1.4);border-color:var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px;gap:1.5rem}
+.logo{display:flex;align-items:baseline;gap:.5rem;font-family:var(--serif);font-size:1.7rem;letter-spacing:.32em;font-weight:400}
+.logo small{font-family:var(--sans);font-size:.6rem;letter-spacing:.3em;color:var(--mute);font-weight:600}
+.nav.on-hero:not(.scrolled){color:#fff}
+.nav.on-hero:not(.scrolled) .logo small{color:rgba(255,255,255,.7)}
+.nav-links{display:flex;gap:2rem;font-size:.88rem;font-weight:500}
+.nav-links a{position:relative;opacity:.85}
+.nav-links a:hover{opacity:1}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:-6px;height:1px;width:0;background:currentColor;transition:width .35s var(--ease)}
+.nav-links a:hover::after{width:100%}
+.nav-actions{display:flex;align-items:center;gap:.6rem}
+.icon-btn{position:relative;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;border:1px solid currentColor;border-color:rgba(127,127,127,.3);transition:background .3s}
+.icon-btn:hover{background:rgba(127,127,127,.12)}
+.icon-btn svg{width:18px;height:18px}
+.badge{position:absolute;top:-3px;right:-3px;min-width:19px;height:19px;border-radius:999px;background:var(--sand);color:#fff;font-size:.68rem;font-weight:700;display:grid;place-items:center;padding:0 5px;transform:scale(0);transition:transform .3s var(--ease)}
+.badge.show{transform:scale(1)}
+.lang{display:flex;border:1px solid rgba(127,127,127,.3);border-radius:999px;padding:3px;font-size:.75rem;font-weight:700}
+.lang button{padding:.4rem .7rem;border-radius:999px;letter-spacing:.08em;opacity:.6}
+.lang button.active{background:var(--ink);color:var(--blanc);opacity:1}
+.nav.on-hero:not(.scrolled) .lang button.active{background:#fff;color:var(--ink)}
+.burger{display:none}
+
+/* HERO */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:linear-gradient(135deg,#2c3e48,#14130F)}
+.hero-media{position:absolute;inset:0}
+.hero-media img{width:100%;height:100%;object-fit:cover;animation:kenburns 24s ease-out both}
+@keyframes kenburns{from{transform:scale(1.15)}to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,12,14,.55) 0%,rgba(10,12,14,.05) 35%,rgba(10,12,14,.25) 60%,rgba(10,12,14,.85) 100%)}
+.hero-inner{position:relative;z-index:2;padding-bottom:7vh;padding-top:140px}
+.hero h1{font-size:clamp(2.8rem,7.4vw,7.2rem);max-width:13ch}
+.hero h1 em{color:var(--sand-2)}
+.hero-sub{max-width:520px;margin-top:1.4rem;font-size:1.08rem;opacity:.88;font-weight:300}
+.reveal-line{display:block;overflow:hidden}
+.reveal-line>span{display:inline-block;transform:translateY(110%);animation:up 1.1s var(--ease) forwards}
+.reveal-line:nth-child(2)>span{animation-delay:.12s}
+.reveal-line:nth-child(3)>span{animation-delay:.24s}
+@keyframes up{to{transform:none}}
+.fade-in{opacity:0;animation:fade 1s .5s var(--ease) forwards}
+@keyframes fade{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+
+.search{margin-top:2.6rem;background:rgba(251,250,247,.96);color:var(--ink);border-radius:22px;padding:.6rem;box-shadow:var(--shadow);max-width:1040px;backdrop-filter:blur(10px)}
+.search-tabs{display:flex;gap:.3rem;padding:.3rem .3rem .6rem}
+.search-tabs button{padding:.55rem 1.1rem;border-radius:999px;font-size:.85rem;font-weight:600;color:var(--mute)}
+.search-tabs button.active{background:var(--ink);color:var(--blanc)}
+.search-row{display:grid;grid-template-columns:1.3fr 1fr 1fr auto;gap:.4rem;align-items:stretch}
+.field{display:flex;flex-direction:column;gap:.15rem;padding:.7rem 1.1rem;border-radius:14px;background:var(--blanc);position:relative}
+.field label{font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);font-weight:700}
+.field select,.field input{border:0;background:transparent;outline:none;font-weight:600;font-size:.98rem;appearance:none;-webkit-appearance:none;width:100%;cursor:pointer}
+.search-row .btn{border-radius:14px;padding-inline:2rem;justify-content:center}
+.hero-meta{display:flex;gap:2.4rem;flex-wrap:wrap;margin-top:2.2rem;font-size:.85rem;opacity:.85}
+.hero-meta b{font-family:var(--serif);font-size:1.6rem;font-weight:400;display:block;line-height:1.1}
+.scroll-cue{position:absolute;right:4vw;bottom:7vh;z-index:2;writing-mode:vertical-rl;font-size:.7rem;letter-spacing:.3em;text-transform:uppercase;opacity:.75;display:flex;align-items:center;gap:1rem}
+.scroll-cue::after{content:"";width:1px;height:70px;background:linear-gradient(#fff,transparent);animation:cue 2s infinite}
+@keyframes cue{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+/* SECTIONS */
+section{padding:clamp(80px,11vw,150px) 0}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;margin-bottom:3rem;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(2.2rem,4.6vw,4rem);margin-top:.8rem;max-width:16ch}
+.sec-head p{max-width:420px;color:var(--ink-2)}
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+
+/* MARQUEE */
+.marquee{border-block:1px solid var(--line);padding:1.3rem 0;overflow:hidden;background:var(--paper)}
+.marquee-track{display:flex;gap:3.5rem;width:max-content;animation:marq 40s linear infinite;font-family:var(--serif);font-size:1.5rem;font-weight:300;color:var(--ink-2)}
+.marquee-track span{display:flex;align-items:center;gap:3.5rem}
+.marquee-track span::after{content:"✦";font-size:.8rem;color:var(--sand)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+/* FILTERS + LISTINGS */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:2rem}
+.chip{padding:.6rem 1.1rem;border-radius:999px;border:1px solid var(--line);font-size:.85rem;font-weight:600;background:var(--paper);transition:all .25s}
+.chip:hover{border-color:var(--ink)}
+.chip.active{background:var(--ink);color:var(--blanc);border-color:var(--ink)}
+.filters select{padding:.6rem 2.2rem .6rem 1.1rem;border-radius:999px;border:1px solid var(--line);background:var(--paper) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%2314130F' fill='none' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right 1rem center;appearance:none;-webkit-appearance:none;font-size:.85rem;font-weight:600;cursor:pointer}
+.filters .spacer{flex:1}
+.count{font-size:.85rem;color:var(--mute)}
+.count b{color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem 1.6rem}
+.card{position:relative;cursor:pointer;display:flex;flex-direction:column;animation:cardIn .7s var(--ease) both}
+@keyframes cardIn{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.card-media{position:relative;aspect-ratio:4/3.1;border-radius:var(--radius);overflow:hidden;background:linear-gradient(135deg,#d9cdb8,#a9b7bd)}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.card:hover .card-media img{transform:scale(1.07)}
+.card-media::after{content:"";position:absolute;inset:auto 0 0 0;height:45%;background:linear-gradient(transparent,rgba(0,0,0,.35));pointer-events:none}
+.tags{position:absolute;top:14px;left:14px;display:flex;gap:.4rem;z-index:2}
+.tag{background:rgba(251,250,247,.94);padding:.35rem .7rem;border-radius:999px;font-size:.7rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.tag.dark{background:var(--ink);color:var(--blanc)}
+.tag.sand{background:var(--sand);color:#fff}
+.fav{position:absolute;top:12px;right:12px;z-index:3;width:40px;height:40px;border-radius:50%;background:rgba(251,250,247,.94);display:grid;place-items:center;transition:transform .3s var(--ease)}
+.fav:hover{transform:scale(1.1)}
+.fav svg{width:18px;height:18px;fill:none;stroke:var(--ink);stroke-width:1.8;transition:fill .3s,stroke .3s}
+.fav.on svg{fill:#C2453A;stroke:#C2453A}
+.fav.pop{animation:pop .45s var(--ease)}
+@keyframes pop{40%{transform:scale(1.35)}}
+.card-photos{position:absolute;bottom:14px;right:14px;z-index:2;color:#fff;font-size:.75rem;font-weight:600;display:flex;gap:.35rem;align-items:center}
+.card-body{padding:1.1rem .2rem 0}
+.card-loc{font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);font-weight:700}
+.card-title{font-family:var(--serif);font-size:1.45rem;font-weight:400;margin:.3rem 0 .6rem;line-height:1.2}
+.card-specs{display:flex;gap:1.1rem;font-size:.85rem;color:var(--ink-2);flex-wrap:wrap}
+.card-specs span{display:flex;gap:.35rem;align-items:center}
+.card-specs svg{width:15px;height:15px;opacity:.6}
+.card-foot{display:flex;justify-content:space-between;align-items:baseline;margin-top:.9rem;padding-top:.9rem;border-top:1px solid var(--line)}
+.price{font-weight:700;font-size:1.15rem}
+.price small{font-weight:500;color:var(--mute);font-size:.8rem}
+.ppsqm{font-size:.78rem;color:var(--mute)}
+.empty{grid-column:1/-1;text-align:center;padding:4rem 1rem;color:var(--mute);border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* FEATURE (spotlight) */
+.spotlight{background:var(--ink);color:var(--blanc);padding:0;overflow:hidden}
+.spot-grid{display:grid;grid-template-columns:1.25fr 1fr;min-height:88vh}
+.spot-media{position:relative;overflow:hidden;background:linear-gradient(135deg,#2a3b44,#0d0d0b)}
+.spot-media img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.spot-body{padding:clamp(40px,7vw,110px);display:flex;flex-direction:column;justify-content:center;gap:1.6rem}
+.spot-body h2{font-size:clamp(2.2rem,4.2vw,3.8rem)}
+.spot-body p{color:rgba(246,243,238,.7);max-width:46ch}
+.spot-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;border-block:1px solid rgba(246,243,238,.15);padding:1.4rem 0}
+.spot-stats b{font-family:var(--serif);font-weight:300;font-size:2rem;display:block}
+.spot-stats span{font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(246,243,238,.55)}
+
+/* AREAS */
+.areas{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:260px;gap:1rem}
+.area{position:relative;border-radius:var(--radius);overflow:hidden;color:#fff;cursor:pointer;background:linear-gradient(135deg,#7d8f97,#3f4a4e)}
+.area:nth-child(1){grid-column:span 2;grid-row:span 2}
+.area:nth-child(4),.area:nth-child(5),.area:nth-child(6){grid-column:span 2}
+.area img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.area:hover img{transform:scale(1.06)}
+.area::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(0,0,0,.7))}
+.area-info{position:absolute;left:1.5rem;right:1.5rem;bottom:1.3rem;z-index:2;display:flex;justify-content:space-between;align-items:flex-end}
+.area-info h3{font-family:var(--serif);font-weight:300;font-size:clamp(1.5rem,2.4vw,2.4rem);line-height:1}
+.area-info span{font-size:.8rem;opacity:.85}
+.area .arrow{width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.5);display:grid;place-items:center;transition:background .3s,transform .4s var(--ease)}
+.area:hover .arrow{background:#fff;color:var(--ink);transform:rotate(-45deg)}
+
+/* SERVICES */
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.service{background:var(--paper);padding:2.4rem 2rem 2.2rem;display:flex;flex-direction:column;gap:1rem;transition:background .4s}
+.service:hover{background:#fff}
+.service .num{font-family:var(--serif);font-size:.95rem;color:var(--sand)}
+.service h3{font-family:var(--serif);font-weight:400;font-size:1.6rem;line-height:1.15}
+.service p{color:var(--ink-2);font-size:.95rem;flex:1}
+.service a{font-weight:700;font-size:.85rem;display:inline-flex;gap:.4rem;align-items:center}
+.service a:hover{color:var(--sand)}
+
+/* VALUATION */
+.valuation{background:var(--paper);border-block:1px solid var(--line)}
+.val-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(30px,6vw,90px);align-items:start}
+.val-card{background:#fff;border-radius:24px;box-shadow:var(--shadow);padding:2rem;border:1px solid var(--line)}
+.steps{display:flex;gap:.4rem;margin-bottom:1.6rem}
+.steps i{flex:1;height:3px;border-radius:3px;background:var(--line);transition:background .4s}
+.steps i.on{background:var(--sand)}
+.vstep{display:none;animation:fade .5s var(--ease)}
+.vstep.active{display:block}
+.vstep h4{font-family:var(--serif);font-weight:400;font-size:1.5rem;margin-bottom:1.2rem}
+.opt-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:.6rem}
+.opt{padding:1rem;border:1px solid var(--line);border-radius:14px;text-align:left;font-weight:600;font-size:.92rem;transition:all .25s;background:var(--paper)}
+.opt:hover{border-color:var(--ink)}
+.opt.sel{border-color:var(--ink);background:var(--ink);color:var(--blanc)}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.inp{display:flex;flex-direction:column;gap:.35rem}
+.inp label{font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);font-weight:700}
+.inp input,.inp select,.inp textarea{padding:.85rem 1rem;border:1px solid var(--line);border-radius:12px;background:var(--paper);outline:none;transition:border-color .2s}
+.inp input:focus,.inp select:focus,.inp textarea:focus{border-color:var(--ink)}
+.inp.full{grid-column:1/-1}
+.check{display:flex;gap:.6rem;align-items:center;font-size:.9rem;font-weight:500;cursor:pointer}
+.check input{width:18px;height:18px;accent-color:var(--ink)}
+.v-nav{display:flex;justify-content:space-between;margin-top:1.6rem}
+.result{text-align:center;padding:1rem 0}
+.result .range{font-family:var(--serif);font-size:clamp(2rem,4vw,3rem);font-weight:300;margin:.6rem 0}
+.result .note{font-size:.8rem;color:var(--mute);max-width:44ch;margin:0 auto 1.4rem}
+.val-points{display:grid;gap:1.2rem;margin-top:2rem}
+.val-points>div{display:flex;gap:1rem;align-items:flex-start}
+.val-points svg{flex:none;width:22px;height:22px;color:var(--sand);margin-top:2px}
+
+/* GOLDEN VISA */
+.gv{position:relative;color:#fff;overflow:hidden;background:var(--sea)}
+.gv-bg{position:absolute;inset:0;opacity:.35}
+.gv-bg img{width:100%;height:100%;object-fit:cover}
+.gv .wrap{position:relative;z-index:2}
+.gv-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:4rem;align-items:center}
+.gv h2{font-size:clamp(2.3rem,4.6vw,4.2rem)}
+.gv p{opacity:.8;margin:1.4rem 0 2rem;max-width:48ch}
+.tiers{display:grid;gap:1rem}
+.tier{background:rgba(255,255,255,.08);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:1.4rem 1.6rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;transition:background .3s}
+.tier:hover{background:rgba(255,255,255,.14)}
+.tier b{font-family:var(--serif);font-weight:300;font-size:2rem}
+.tier span{font-size:.88rem;opacity:.8;max-width:30ch;text-align:right}
+.disclaimer{font-size:.74rem;opacity:.6;margin-top:1rem}
+
+/* PROCESS */
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;counter-reset:step}
+.pstep{border-top:1px solid var(--ink);padding-top:1.4rem}
+.pstep .n{font-family:var(--serif);font-size:3rem;font-weight:300;color:var(--sand);line-height:1}
+.pstep h4{font-size:1.1rem;margin:.8rem 0 .5rem}
+.pstep p{color:var(--ink-2);font-size:.93rem}
+
+/* TEAM */
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.member{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:2rem;display:flex;flex-direction:column;gap:1rem}
+.avatar{width:84px;height:84px;border-radius:50%;background:linear-gradient(135deg,var(--sand-2),var(--sand));display:grid;place-items:center;font-family:var(--serif);font-size:1.9rem;color:#fff}
+.member h4{font-family:var(--serif);font-weight:400;font-size:1.5rem}
+.member .role{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);font-weight:700}
+.member .links{display:flex;gap:.5rem;margin-top:auto}
+.member.join{background:var(--ink);color:var(--blanc);justify-content:center}
+.member.join p{color:rgba(246,243,238,.7)}
+
+/* CONTACT */
+.contact-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(30px,6vw,90px)}
+.contact-info{display:grid;gap:1.6rem;margin-top:2rem}
+.ci{display:flex;gap:1rem;align-items:flex-start;padding-bottom:1.4rem;border-bottom:1px solid var(--line)}
+.ci svg{width:22px;height:22px;color:var(--sand);flex:none;margin-top:3px}
+.ci small{display:block;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);font-weight:700}
+.ci a,.ci p{font-size:1.15rem;font-weight:500}
+.ci a:hover{color:var(--sand)}
+.map-card{position:relative;border-radius:var(--radius);overflow:hidden;height:220px;margin-top:1rem;background:
+  radial-gradient(circle at 60% 45%,rgba(184,151,106,.35),transparent 30%),
+  repeating-linear-gradient(0deg,transparent 0 38px,rgba(20,19,15,.06) 38px 39px),
+  repeating-linear-gradient(90deg,transparent 0 38px,rgba(20,19,15,.06) 38px 39px),#ECE7DF;display:grid;place-items:center}
+.pin{display:flex;flex-direction:column;align-items:center;gap:.5rem;font-weight:700;font-size:.85rem}
+.pin i{width:18px;height:18px;border-radius:50%;background:var(--ink);box-shadow:0 0 0 8px rgba(20,19,15,.12),0 0 0 18px rgba(20,19,15,.06);animation:pulse 2.2s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 12px rgba(20,19,15,.10),0 0 0 26px rgba(20,19,15,.03)}}
+
+/* FOOTER */
+footer{background:var(--ink);color:rgba(246,243,238,.75);padding:90px 0 40px}
+.foot-top{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:3rem;padding-bottom:4rem;border-bottom:1px solid rgba(246,243,238,.12)}
+footer .logo{color:var(--blanc)}
+footer h5{color:var(--blanc);font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;margin-bottom:1.2rem}
+footer ul{list-style:none;display:grid;gap:.6rem;font-size:.92rem}
+footer a:hover{color:var(--blanc)}
+.news{display:flex;margin-top:1.6rem;border-bottom:1px solid rgba(246,243,238,.3);max-width:380px}
+.news input{flex:1;background:transparent;border:0;outline:none;padding:.8rem 0;color:var(--blanc)}
+.news button{color:var(--blanc);font-weight:700;font-size:.85rem}
+.foot-big{font-family:var(--serif);font-weight:300;font-size:clamp(4rem,17vw,16rem);letter-spacing:.12em;color:rgba(246,243,238,.06);line-height:1;margin:2rem 0 1rem;text-align:center;user-select:none}
+.foot-bottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;font-size:.8rem}
+
+/* MODAL */
+.modal{position:fixed;inset:0;z-index:100;display:none}
+.modal.open{display:block}
+.modal-bg{position:absolute;inset:0;background:rgba(10,10,8,.6);backdrop-filter:blur(6px);animation:fade .35s}
+.modal-panel{position:absolute;inset:3vh 3vw;background:var(--blanc);border-radius:24px;overflow:auto;animation:panelIn .55s var(--ease);overscroll-behavior:contain}
+@keyframes panelIn{from{opacity:0;transform:translateY(40px) scale(.98)}to{opacity:1;transform:none}}
+.modal-close{position:sticky;top:16px;margin-left:calc(100% - 64px);z-index:5;width:48px;height:48px;border-radius:50%;background:var(--paper);box-shadow:0 6px 20px rgba(0,0,0,.15);display:grid;place-items:center}
+.gallery{position:relative;margin-top:-48px;height:min(62vh,620px);background:linear-gradient(135deg,#cfc4b2,#8fa1a8)}
+.gallery img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .7s}
+.gallery img.on{opacity:1}
+.g-nav{position:absolute;inset:auto 1.5rem 1.5rem auto;display:flex;gap:.5rem;z-index:2}
+.g-nav button{width:48px;height:48px;border-radius:50%;background:rgba(251,250,247,.92);display:grid;place-items:center}
+.g-count{position:absolute;left:1.5rem;bottom:1.5rem;z-index:2;background:rgba(20,19,15,.7);color:#fff;padding:.45rem .9rem;border-radius:999px;font-size:.8rem;font-weight:600}
+.m-body{display:grid;grid-template-columns:1.5fr 1fr;gap:3rem;padding:2.6rem clamp(1.2rem,4vw,3.5rem) 3.5rem}
+.m-body>*{min-width:0}
+.m-body h2{font-family:var(--serif);font-weight:300;font-size:clamp(2rem,3.6vw,3.2rem);line-height:1.1;margin:.4rem 0 1rem}
+.m-specs{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin:1.6rem 0}
+.m-specs div{padding:1.1rem;border-right:1px solid var(--line)}
+.m-specs div:last-child{border:0}
+.m-specs small{display:block;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);font-weight:700}
+.m-specs b{font-family:var(--serif);font-weight:400;font-size:1.5rem}
+.m-desc{color:var(--ink-2);font-size:1.02rem;max-width:62ch}
+.feats{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.4rem}
+.feats span{padding:.5rem .9rem;border-radius:999px;background:var(--paper);border:1px solid var(--line);font-size:.82rem;font-weight:600}
+.energy{display:flex;gap:3px;margin-top:1.6rem;align-items:flex-end}
+.energy i{width:30px;height:22px;border-radius:4px;display:grid;place-items:center;font-style:normal;font-size:.7rem;font-weight:800;color:#fff;opacity:.35}
+.energy i.on{opacity:1;height:30px;outline:2px solid var(--ink);outline-offset:2px}
+.side{position:sticky;top:20px;align-self:start;display:grid;gap:1rem}
+.box{background:#fff;border:1px solid var(--line);border-radius:20px;padding:1.6rem}
+.box h4{font-family:var(--serif);font-weight:400;font-size:1.35rem;margin-bottom:1rem}
+.m-price{font-size:2rem;font-weight:700;letter-spacing:-.02em}
+.slots{display:flex;gap:.4rem;overflow-x:auto;padding-bottom:.4rem;margin-bottom:.8rem;scrollbar-width:none}
+.slot{flex:none;padding:.6rem .8rem;border:1px solid var(--line);border-radius:12px;text-align:center;font-size:.75rem;font-weight:600;background:var(--paper);line-height:1.25}
+.slot b{display:block;font-size:1.05rem}
+.slot.sel{background:var(--ink);color:var(--blanc);border-color:var(--ink)}
+.calc-row{display:flex;justify-content:space-between;font-size:.85rem;margin:.9rem 0 .3rem;font-weight:600}
+input[type=range]{width:100%;accent-color:var(--ink)}
+.calc-out{margin-top:1rem;padding-top:1rem;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:baseline}
+.calc-out b{font-size:1.6rem}
+.share{display:flex;gap:.5rem}
+.share .btn{flex:1;justify-content:center;padding:.8rem}
+
+/* DRAWER */
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(440px,100vw);background:var(--blanc);z-index:110;transform:translateX(100%);transition:transform .5s var(--ease);display:flex;flex-direction:column;box-shadow:-20px 0 60px rgba(0,0,0,.15)}
+.drawer.open{transform:none}
+.drawer-head{display:flex;justify-content:space-between;align-items:center;padding:1.6rem;border-bottom:1px solid var(--line)}
+.drawer-head h3{font-family:var(--serif);font-weight:400;font-size:1.6rem}
+.drawer-list{flex:1;overflow:auto;padding:1rem 1.6rem;display:grid;gap:1rem;align-content:start}
+.mini{display:grid;grid-template-columns:96px 1fr auto;gap:1rem;align-items:center;cursor:pointer}
+.mini .ph{width:96px;height:76px;border-radius:12px;overflow:hidden;background:linear-gradient(135deg,#d9cdb8,#a9b7bd)}
+.mini .ph img{width:100%;height:100%;object-fit:cover}
+.mini b{display:block;font-size:.95rem}
+.mini small{color:var(--mute)}
+.scrim{position:fixed;inset:0;background:rgba(10,10,8,.4);z-index:105;opacity:0;pointer-events:none;transition:opacity .4s}
+.scrim.on{opacity:1;pointer-events:auto}
+
+/* FLOATING */
+.wa{position:fixed;right:24px;bottom:24px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 12px 30px rgba(37,211,102,.4);transition:transform .3s var(--ease)}
+.wa:hover{transform:scale(1.08)}
+.wa svg{width:30px;height:30px}
+.mbar{display:none}
+.toast{position:fixed;left:50%;bottom:30px;transform:translate(-50%,40px);opacity:0;visibility:hidden;z-index:200;background:var(--ink);color:var(--blanc);padding:1rem 1.4rem;border-radius:14px;font-weight:600;font-size:.92rem;transition:transform .5s var(--ease),opacity .4s,visibility .4s;display:flex;gap:.7rem;align-items:center;box-shadow:var(--shadow)}
+.toast.show{transform:translate(-50%,0);opacity:1;visibility:visible}
+.toast svg{width:20px;height:20px;color:var(--sand-2)}
+
+/* MOBILE MENU */
+.mmenu{position:fixed;inset:0;z-index:90;background:var(--ink);color:var(--blanc);display:flex;flex-direction:column;justify-content:center;padding:0 8vw;gap:1.2rem;clip-path:circle(0 at calc(100% - 40px) 40px);transition:clip-path .7s var(--ease)}
+.mmenu.open{clip-path:circle(150% at calc(100% - 40px) 40px)}
+.mmenu a{font-family:var(--serif);font-size:2.6rem;font-weight:300}
+
+@media (max-width:1080px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .nav-links{display:none}
+  .burger{display:grid}
+  .spot-grid,.val-grid,.gv-grid,.contact-grid,.m-body{grid-template-columns:1fr}
+  .spot-media{min-height:55vh}
+  .services{grid-template-columns:1fr 1fr}
+  .process{grid-template-columns:1fr 1fr}
+  .foot-top{grid-template-columns:1fr 1fr}
+  .side{position:static}
+}
+@media (max-width:720px){
+  .grid,.services,.team,.process{grid-template-columns:1fr}
+  .search-row{grid-template-columns:1fr 1fr}
+  .search-row .field:first-child{grid-column:1/-1}
+  .search-row .btn{grid-column:1/-1;padding:1rem}
+  .areas{grid-template-columns:1fr 1fr;grid-auto-rows:190px}
+  .area:nth-child(1){grid-column:span 2;grid-row:span 1}
+  .area:nth-child(n+2){grid-column:span 1}
+  .area:nth-child(4){grid-column:span 2}
+  .scroll-cue,.hide-m{display:none}
+  .m-specs{grid-template-columns:1fr 1fr}
+  .m-specs div:nth-child(2){border-right:0}
+  .m-specs div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .modal-panel{inset:0;border-radius:0}
+  .form-grid,.opt-grid{grid-template-columns:1fr}
+  .foot-top{grid-template-columns:1fr}
+  .wa{display:none}
+  .mbar{display:grid;grid-template-columns:repeat(3,1fr);position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(251,250,247,.95);backdrop-filter:blur(14px);border-top:1px solid var(--line);padding:.5rem .5rem calc(.5rem + env(safe-area-inset-bottom))}
+  .mbar a{display:flex;flex-direction:column;align-items:center;gap:.15rem;font-size:.72rem;font-weight:700;padding:.4rem}
+  .mbar svg{width:22px;height:22px}
+  body{padding-bottom:70px}
+  .hero-inner{padding-bottom:110px}
+  .area .arrow{display:none}
+  .area-info{left:1rem;right:1rem;bottom:1rem}
+  .hero-meta{gap:1.4rem}
+  .lang{display:none}
+  .mmenu .lang{display:flex;align-self:flex-start;border-color:rgba(255,255,255,.3)}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}.reveal-line>span{transform:none}.fade-in{opacity:1}}
+</style>
+</head>
+<body>
+
+<!-- SVG sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-9.5-9.3C1.1 7.8 3.4 4.5 6.9 4.5c2 0 3.6 1.1 5.1 3 1.5-1.9 3.1-3 5.1-3 3.5 0 5.8 3.3 4.4 6.7-2 4.7-9.5 9.3-9.5 9.3z"/></symbol>
+  <symbol id="i-bed" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 18V6M21 18v-5a3 3 0 0 0-3-3H9v5M3 13h18M6.5 10.5a1.5 1.5 0 1 0 0-.01"/></symbol>
+  <symbol id="i-bath" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h16v3a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5v-3zM6 12V5a2 2 0 0 1 4 0M7 20l-1 2M17 20l1 2"/></symbol>
+  <symbol id="i-area" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 4h16v16H4zM4 9h5V4M20 15h-5v5"/></symbol>
+  <symbol id="i-cam" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8h4l2-3h6l2 3h4v11H3z"/><circle cx="12" cy="13" r="3.5"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 6l-6 6 6 6"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 6l6 6-6 6"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.5 2.5L16 9.5"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 8h16M4 16h16"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3z"/></symbol>
+  <symbol id="i-share" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></symbol>
+</svg>
+
+<!-- NAV -->
+<header class="nav on-hero" id="nav">
+  <div class="wrap">
+    <a href="#top" class="logo" aria-label="Blanc Group">BLANC <small>GROUP</small></a>
+    <nav class="nav-links">
+      <a href="#properties" data-i18n="nav.props">Ακίνητα</a>
+      <a href="#areas" data-i18n="nav.areas">Περιοχές</a>
+      <a href="#services" data-i18n="nav.services">Υπηρεσίες</a>
+      <a href="#valuation" data-i18n="nav.val">Εκτίμηση</a>
+      <a href="#golden-visa">Golden Visa</a>
+      <a href="#contact" data-i18n="nav.contact">Επικοινωνία</a>
+    </nav>
+    <div class="nav-actions">
+      <div class="lang" role="group" aria-label="Language">
+        <button data-lang="el" class="active">EL</button><button data-lang="en">EN</button>
+      </div>
+      <button class="icon-btn" id="favBtn" aria-label="Favorites"><svg><use href="#i-heart" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span class="badge" id="favCount">0</span></button>
+      <a class="btn btn-sand hide-m" href="#valuation" data-i18n="nav.cta">Δωρεάν εκτίμηση</a>
+      <button class="icon-btn burger" id="burger" aria-label="Menu"><svg><use href="#i-menu"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<div class="mmenu" id="mmenu">
+  <a href="#properties" data-i18n="nav.props">Ακίνητα</a>
+  <a href="#areas" data-i18n="nav.areas">Περιοχές</a>
+  <a href="#services" data-i18n="nav.services">Υπηρεσίες</a>
+  <a href="#valuation" data-i18n="nav.val">Εκτίμηση</a>
+  <a href="#golden-visa">Golden Visa</a>
+  <a href="#contact" data-i18n="nav.contact">Επικοινωνία</a>
+  <div class="lang"><button data-lang="el" class="active">EL</button><button data-lang="en">EN</button></div>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="top" style="padding:0">
+  <div class="hero-media"><img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=2400&q=80" alt="" fetchpriority="high" onerror="this.remove()"></div>
+  <div class="wrap hero-inner">
+    <p class="eyebrow fade-in" style="color:var(--sand-2)" data-i18n="hero.eyebrow">Real Estate · Αθήνα &amp; Ελληνικά Νησιά</p>
+    <h1 class="h-display" style="margin-top:1rem">
+      <span class="reveal-line"><span data-i18n="hero.l1">Το σπίτι που</span></span>
+      <span class="reveal-line"><span data-i18n-html="hero.l2">σας <em>ταιριάζει,</em></span></span>
+      <span class="reveal-line"><span data-i18n="hero.l3">χωρίς θόρυβο.</span></span>
+    </h1>
+    <p class="hero-sub fade-in" data-i18n="hero.sub">Επιλεγμένες κατοικίες, βίλες, οικόπεδα και επαγγελματικοί χώροι — από τα Νότια Προάστια έως τις Κυκλάδες. Με προσωπικό σύμβουλο από την πρώτη επίσκεψη έως το συμβόλαιο.</p>
+
+    <form class="search fade-in" id="heroSearch" style="animation-delay:.7s">
+      <div class="search-tabs">
+        <button type="button" class="active" data-deal="sale" data-i18n="deal.sale">Αγορά</button>
+        <button type="button" data-deal="rent" data-i18n="deal.rent">Ενοικίαση</button>
+        <button type="button" data-deal="all" data-i18n="deal.all">Όλα</button>
+      </div>
+      <div class="search-row">
+        <div class="field"><label data-i18n="f.where">Περιοχή</label>
+          <select id="sArea"><option value="" data-i18n="f.anyArea">Όλες οι περιοχές</option></select></div>
+        <div class="field"><label data-i18n="f.type">Τύπος</label>
+          <select id="sType"><option value="" data-i18n="f.anyType">Όλοι οι τύποι</option></select></div>
+        <div class="field"><label data-i18n="f.budget">Προϋπολογισμός</label>
+          <select id="sBudget">
+            <option value="" data-i18n="f.anyBudget">Χωρίς όριο</option>
+            <option value="300000">≤ €300.000</option><option value="800000">≤ €800.000</option>
+            <option value="1500000">≤ €1.500.000</option><option value="99999999">€1.500.000+</option>
+          </select></div>
+        <button class="btn btn-dark" type="submit"><svg><use href="#i-arrow"/></svg><span data-i18n="f.search">Αναζήτηση</span></button>
+      </div>
+    </form>
+
+    <div class="hero-meta fade-in" style="animation-delay:.9s">
+      <div><b>250+</b><span data-i18n="hero.m1">ενεργά ακίνητα</span></div>
+      <div><b>EL · EN</b><span data-i18n="hero.m2">εξυπηρέτηση</span></div>
+      <div><b data-i18n="hero.m3b">Μαρούσι</b><span data-i18n="hero.m3">έδρα, Ακακιών 52</span></div>
+    </div>
+  </div>
+  <div class="scroll-cue" data-i18n="hero.scroll">Scroll</div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+
+<!-- PROPERTIES -->
+<section id="properties">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><p class="eyebrow" data-i18n="p.eyebrow">Επιλεγμένα ακίνητα</p>
+      <h2 class="h-display" data-i18n-html="p.title">Ακίνητα με <em>χαρακτήρα</em></h2></div>
+      <p data-i18n="p.sub">Φιλτράρετε σε πραγματικό χρόνο, αποθηκεύστε τα αγαπημένα σας και κλείστε επίσκεψη με ένα κλικ.</p>
+    </div>
+    <div class="filters reveal">
+      <button class="chip active" data-fdeal="all" data-i18n="deal.all">Όλα</button>
+      <button class="chip" data-fdeal="sale" data-i18n="deal.sale2">Πώληση</button>
+      <button class="chip" data-fdeal="rent" data-i18n="deal.rent">Ενοικίαση</button>
+      <select id="fType" aria-label="type"><option value="" data-i18n="f.anyType">Όλοι οι τύποι</option></select>
+      <select id="fArea" aria-label="area"><option value="" data-i18n="f.anyArea">Όλες οι περιοχές</option></select>
+      <span class="spacer"></span>
+      <span class="count" id="count"></span>
+      <select id="fSort" aria-label="sort">
+        <option value="feat" data-i18n="s.feat">Προτεινόμενα</option>
+        <option value="pasc" data-i18n="s.pasc">Τιμή ↑</option>
+        <option value="pdesc" data-i18n="s.pdesc">Τιμή ↓</option>
+        <option value="size" data-i18n="s.size">Εμβαδόν ↓</option>
+      </select>
+    </div>
+    <div class="grid" id="grid"></div>
+    <div style="text-align:center;margin-top:3.5rem" class="reveal">
+      <a class="btn btn-light" href="#contact"><span data-i18n="p.more">Δείτε και τα 250+ ακίνητα</span><svg><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- SPOTLIGHT -->
+<section class="spotlight" id="spotlight">
+  <div class="spot-grid">
+    <div class="spot-media"><img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1800&q=80" alt="" loading="lazy" onerror="this.remove()"></div>
+    <div class="spot-body reveal">
+      <p class="eyebrow" data-i18n="sp.eyebrow">Ακίνητο της εβδομάδας</p>
+      <h2 class="h-display" data-i18n-html="sp.title">Μεζονέτα 530 τ.μ. στη <em>Βάρκιζα</em></h2>
+      <p data-i18n="sp.text">Μια σπάνια κατοικία στα Νότια Προάστια — πέντε υπνοδωμάτια, ιδιωτικοί υπαίθριοι χώροι και η Αθηναϊκή Ριβιέρα σε απόσταση αναπνοής.</p>
+      <div class="spot-stats">
+        <div><b>530</b><span data-i18n="u.sqm">τ.μ.</span></div>
+        <div><b>5</b><span data-i18n="u.beds">υπνοδωμάτια</span></div>
+        <div><b>€7,5M</b><span data-i18n="u.price">τιμή</span></div>
+      </div>
+      <div style="display:flex;gap:.8rem;flex-wrap:wrap">
+        <button class="btn btn-sand" data-open="vari-530"><span data-i18n="sp.cta">Δείτε το ακίνητο</span><svg><use href="#i-arrow"/></svg></button>
+        <a class="btn" style="border:1px solid rgba(246,243,238,.3)" href="#contact" data-i18n="sp.cta2">Ιδιωτική ξενάγηση</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AREAS -->
+<section id="areas">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><p class="eyebrow" data-i18n="a.eyebrow">Περιοχές</p>
+      <h2 class="h-display" data-i18n-html="a.title">Από τη <em>Ριβιέρα</em> ως τις Κυκλάδες</h2></div>
+      <p data-i18n="a.sub">Γνωρίζουμε κάθε γειτονιά που δουλεύουμε. Επιλέξτε περιοχή για να δείτε άμεσα τα διαθέσιμα ακίνητα.</p>
+    </div>
+    <div class="areas reveal" id="areaGrid"></div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><p class="eyebrow" data-i18n="sv.eyebrow">Υπηρεσίες</p>
+      <h2 class="h-display" data-i18n-html="sv.title">Ένας συνεργάτης, <em>όλη</em> η διαδρομή</h2></div>
+    </div>
+    <div class="services reveal" id="services-grid"></div>
+  </div>
+</section>
+
+<!-- VALUATION -->
+<section class="valuation" id="valuation">
+  <div class="wrap val-grid">
+    <div class="reveal">
+      <p class="eyebrow" data-i18n="v.eyebrow">Για ιδιοκτήτες</p>
+      <h2 class="h-display" style="font-size:clamp(2.2rem,4.4vw,3.8rem);margin-top:.8rem" data-i18n-html="v.title">Πόσο αξίζει το <em>ακίνητό σας;</em></h2>
+      <p style="margin-top:1.2rem;color:var(--ink-2);max-width:46ch" data-i18n="v.sub">Πάρτε ενδεικτικό εύρος τιμής σε 60 δευτερόλεπτα. Στη συνέχεια, ένας σύμβουλός μας σας στέλνει δωρεάν, τεκμηριωμένη εκτίμηση με συγκριτικά της περιοχής.</p>
+      <div class="val-points">
+        <div><svg><use href="#i-check"/></svg><div><b data-i18n="v.p1">Χωρίς δέσμευση</b><br><span style="color:var(--ink-2)" data-i18n="v.p1t">Η εκτίμηση είναι δωρεάν και εμπιστευτική.</span></div></div>
+        <div><svg><use href="#i-check"/></svg><div><b data-i18n="v.p2">Πραγματικά συγκριτικά</b><br><span style="color:var(--ink-2)" data-i18n="v.p2t">Βασισμένη σε πρόσφατες συναλλαγές και ζητούμενες τιμές.</span></div></div>
+        <div><svg><use href="#i-check"/></svg><div><b data-i18n="v.p3">Στρατηγική πώλησης</b><br><span style="color:var(--ink-2)" data-i18n="v.p3t">Φωτογράφιση, προβολή σε ΕΛ/ΕΝ αγοραστές, διαπραγμάτευση.</span></div></div>
+      </div>
+    </div>
+    <div class="val-card reveal">
+      <div class="steps"><i class="on"></i><i></i><i></i><i></i></div>
+      <div class="vstep active" data-step="0">
+        <h4 data-i18n="v.s1">Τι είδους ακίνητο έχετε;</h4>
+        <div class="opt-grid" data-key="type"></div>
+      </div>
+      <div class="vstep" data-step="1">
+        <h4 data-i18n="v.s2">Πού βρίσκεται;</h4>
+        <div class="opt-grid" data-key="area"></div>
+      </div>
+      <div class="vstep" data-step="2">
+        <h4 data-i18n="v.s3">Λίγα στοιχεία ακόμη</h4>
+        <div class="form-grid">
+          <div class="inp"><label data-i18n="v.sqm">Εμβαδόν (τ.μ.)</label><input type="number" id="vSqm" value="120" min="20" max="2000"></div>
+          <div class="inp"><label data-i18n="v.year">Έτος κατασκευής</label>
+            <select id="vYear"><option value="1.15">2020+</option><option value="1.0" selected>2005–2019</option><option value=".86">1985–2004</option><option value=".74" data-i18n="v.old">Πριν το 1985</option></select></div>
+          <div class="inp full"><label data-i18n="v.cond">Κατάσταση</label>
+            <select id="vCond"><option value="1.08" data-i18n="v.c1">Ανακαινισμένο / άριστο</option><option value="1" selected data-i18n="v.c2">Καλή κατάσταση</option><option value=".82" data-i18n="v.c3">Θέλει ανακαίνιση</option></select></div>
+          <label class="check"><input type="checkbox" id="vSea"> <span data-i18n="v.sea">Θέα θάλασσα</span></label>
+          <label class="check"><input type="checkbox" id="vPark"> <span data-i18n="v.park">Θέση στάθμευσης</span></label>
+        </div>
+      </div>
+      <div class="vstep" data-step="3">
+        <div class="result">
+          <p class="eyebrow" data-i18n="v.res">Ενδεικτικό εύρος αξίας</p>
+          <div class="range" id="vRange">—</div>
+          <p class="note" data-i18n="v.note">Αυτόματος υπολογισμός με ενδεικτικές τιμές ανά τ.μ. — δεν αποτελεί επίσημη εκτίμηση. Αφήστε στοιχεία για αναλυτική αποτίμηση από σύμβουλο.</p>
+          <form class="form-grid" id="vLead" style="text-align:left">
+            <div class="inp"><label data-i18n="c.name">Ονοματεπώνυμο</label><input required></div>
+            <div class="inp"><label data-i18n="c.phone">Τηλέφωνο</label><input type="tel" required></div>
+            <button class="btn btn-dark" style="grid-column:1/-1;justify-content:center" data-i18n="v.send">Θέλω αναλυτική εκτίμηση</button>
+          </form>
+        </div>
+      </div>
+      <div class="v-nav">
+        <button class="btn btn-light" id="vBack" style="visibility:hidden" data-i18n="v.back">Πίσω</button>
+        <button class="btn btn-dark" id="vNext" data-i18n="v.next">Συνέχεια</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GOLDEN VISA -->
+<section class="gv" id="golden-visa">
+  <div class="gv-bg"><img src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=2000&q=70" alt="" loading="lazy" onerror="this.remove()"></div>
+  <div class="wrap gv-grid">
+    <div class="reveal">
+      <p class="eyebrow" style="color:var(--sand-2)">Golden Visa · International Buyers</p>
+      <h2 class="h-display" style="margin-top:.8rem" data-i18n-html="gv.title">Άδεια διαμονής μέσω <em>ακινήτου</em></h2>
+      <p data-i18n="gv.text">Συνοδεύουμε επενδυτές εκτός ΕΕ σε όλη τη διαδικασία: επιλογή ακινήτου που πληροί τα κριτήρια, συνεργασία με δικηγόρο και συμβολαιογράφο, ΑΦΜ, τραπεζικό λογαριασμό και υποβολή φακέλου.</p>
+      <a href="#contact" class="btn btn-sand"><span data-i18n="gv.cta">Κλείστε δωρεάν συμβουλευτική</span><svg><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="tiers reveal">
+      <div class="tier"><b>€800K</b><span data-i18n="gv.t1">Αττική, Θεσσαλονίκη, Μύκονος, Σαντορίνη & νησιά άνω των 3.100 κατοίκων</span></div>
+      <div class="tier"><b>€400K</b><span data-i18n="gv.t2">Υπόλοιπη Ελλάδα</span></div>
+      <div class="tier"><b>€250K</b><span data-i18n="gv.t3">Μετατροπή επαγγελματικού σε κατοικία ή διατηρητέα</span></div>
+      <p class="disclaimer" data-i18n="gv.disc">Ενδεικτικά όρια βάσει ν. 5100/2024 — επιβεβαιώνονται με τον νομικό σας σύμβουλο πριν από κάθε επένδυση.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><p class="eyebrow" data-i18n="pr.eyebrow">Πώς δουλεύουμε</p>
+      <h2 class="h-display" data-i18n-html="pr.title">Τέσσερα βήματα, <em>καμία</em> έκπληξη</h2></div>
+    </div>
+    <div class="process reveal" id="processGrid"></div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section id="team" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><p class="eyebrow" data-i18n="t.eyebrow">Η ομάδα</p>
+      <h2 class="h-display" data-i18n-html="t.title">Άνθρωποι, όχι <em>αγγελίες</em></h2></div>
+    </div>
+    <div class="team reveal">
+      <div class="member">
+        <div class="avatar">ΣΤ</div>
+        <div><h4 data-i18n="t.m1">Στέφανος Τσάλος</h4><p class="role">Managing Director</p></div>
+        <p style="color:var(--ink-2)" data-i18n="t.m1t">Χαράσσει τη στρατηγική του γραφείου και αναλαμβάνει προσωπικά τις μεγάλες συναλλαγές και τις επενδυτικές συμφωνίες.</p>
+        <div class="links"><a class="btn btn-light" href="tel:+302102824999"><svg><use href="#i-phone"/></svg><span data-i18n="t.call">Κλήση</span></a><a class="btn btn-light" href="mailto:contact@blancgroup.gr"><svg><use href="#i-mail"/></svg>Email</a></div>
+      </div>
+      <div class="member">
+        <div class="avatar" style="background:linear-gradient(135deg,#6f8794,var(--sea))">ΑΠ</div>
+        <div><h4 data-i18n="t.m2">Άγγελος Παπαμίκρος</h4><p class="role">Real Estate Advisor</p></div>
+        <p style="color:var(--ink-2)" data-i18n="t.m2t">Σας καθοδηγεί από την πρώτη επίσκεψη ως την υπογραφή — με γνώση της αγοράς και διαθεσιμότητα όταν τη χρειάζεστε.</p>
+        <div class="links"><a class="btn btn-light" href="tel:+302102824999"><svg><use href="#i-phone"/></svg><span data-i18n="t.call">Κλήση</span></a><a class="btn btn-light" href="mailto:contact@blancgroup.gr"><svg><use href="#i-mail"/></svg>Email</a></div>
+      </div>
+      <div class="member join">
+        <p class="eyebrow" style="color:var(--sand-2)" data-i18n="t.j">Καριέρα</p>
+        <h4 data-i18n="t.jt">Γίνετε μέλος της ομάδας</h4>
+        <p data-i18n="t.jtx">Αναζητούμε συμβούλους ακινήτων με πάθος για την εξυπηρέτηση.</p>
+        <a href="mailto:contact@blancgroup.gr" class="btn btn-sand" style="align-self:flex-start" data-i18n="t.jcta">Στείλτε βιογραφικό</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" style="background:var(--paper);border-top:1px solid var(--line)">
+  <div class="wrap contact-grid">
+    <div class="reveal">
+      <p class="eyebrow" data-i18n="c.eyebrow">Επικοινωνία</p>
+      <h2 class="h-display" style="font-size:clamp(2.2rem,4.4vw,3.8rem);margin-top:.8rem" data-i18n-html="c.title">Ας μιλήσουμε για το <em>επόμενο</em> σας βήμα</h2>
+      <div class="contact-info">
+        <div class="ci"><svg><use href="#i-phone"/></svg><div><small data-i18n="c.tel">Τηλέφωνο</small><a href="tel:+302102824999">+30 210 28 24 999</a></div></div>
+        <div class="ci"><svg><use href="#i-mail"/></svg><div><small>Email</small><a href="mailto:contact@blancgroup.gr">contact@blancgroup.gr</a></div></div>
+        <div class="ci"><svg><use href="#i-pin"/></svg><div><small data-i18n="c.office">Γραφείο</small><a href="https://www.google.com/maps/search/?api=1&query=Akakion+52+Marousi" target="_blank" rel="noopener" data-i18n="c.addr">Ακακιών 52, Μαρούσι 151 25</a></div></div>
+      </div>
+      <a class="map-card" href="https://www.google.com/maps/search/?api=1&query=Akakion+52+Marousi" target="_blank" rel="noopener"><span class="pin"><i></i>Blanc Group · <span data-i18n="c.dir">Οδηγίες</span> →</span></a>
+    </div>
+    <form class="val-card reveal" id="contactForm">
+      <h4 style="font-family:var(--serif);font-weight:400;font-size:1.6rem;margin-bottom:1.2rem" data-i18n="c.formt">Στείλτε μας μήνυμα</h4>
+      <div class="opt-grid" style="margin-bottom:1rem" id="intent">
+        <button type="button" class="opt sel" data-i18n="c.i1">Θέλω να αγοράσω</button>
+        <button type="button" class="opt" data-i18n="c.i2">Θέλω να πουλήσω</button>
+        <button type="button" class="opt" data-i18n="c.i3">Θέλω να νοικιάσω</button>
+        <button type="button" class="opt" data-i18n="c.i4">Golden Visa</button>
+      </div>
+      <div class="form-grid">
+        <div class="inp"><label data-i18n="c.name">Ονοματεπώνυμο</label><input required autocomplete="name"></div>
+        <div class="inp"><label data-i18n="c.phone">Τηλέφωνο</label><input type="tel" required autocomplete="tel"></div>
+        <div class="inp full"><label>Email</label><input type="email" autocomplete="email"></div>
+        <div class="inp full"><label data-i18n="c.msg">Μήνυμα</label><textarea rows="4" data-i18n-ph="c.msgph" placeholder="Περιοχή, προϋπολογισμός, τ.μ., χρονοδιάγραμμα…"></textarea></div>
+        <label class="check full" style="grid-column:1/-1"><input type="checkbox" required> <span style="font-size:.8rem;color:var(--ink-2)" data-i18n="c.gdpr">Συμφωνώ με την επεξεργασία των στοιχείων μου σύμφωνα με την Πολιτική Απορρήτου (GDPR).</span></label>
+        <button class="btn btn-dark" style="grid-column:1/-1;justify-content:center"><span data-i18n="c.send">Αποστολή</span><svg><use href="#i-arrow"/></svg></button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <a href="#top" class="logo">BLANC <small>GROUP</small></a>
+        <p style="margin-top:1rem;max-width:36ch;font-size:.92rem" data-i18n="ft.about">Μεσιτικό γραφείο με έδρα το Μαρούσι. Αγοραπωλησίες και μισθώσεις κατοικιών, οικοπέδων και επαγγελματικών ακινήτων σε Αθήνα και νησιά.</p>
+        <form class="news" id="newsForm"><input type="email" required data-i18n-ph="ft.news" placeholder="Νέα ακίνητα στο email σας"><button data-i18n="ft.sub">Εγγραφή →</button></form>
+      </div>
+      <div><h5 data-i18n="nav.props">Ακίνητα</h5><ul><li><a href="#properties" data-i18n="deal.sale2">Πώληση</a></li><li><a href="#properties" data-i18n="deal.rent">Ενοικίαση</a></li><li><a href="#properties" data-i18n="ft.land">Οικόπεδα</a></li><li><a href="#properties" data-i18n="ft.comm">Επαγγελματικά</a></li></ul></div>
+      <div><h5 data-i18n="nav.services">Υπηρεσίες</h5><ul><li><a href="#valuation" data-i18n="nav.val">Εκτίμηση</a></li><li><a href="#golden-visa">Golden Visa</a></li><li><a href="#services" data-i18n="ft.pm">Διαχείριση ακινήτων</a></li><li><a href="#team" data-i18n="ft.team">Η ομάδα</a></li></ul></div>
+      <div><h5 data-i18n="nav.contact">Επικοινωνία</h5><ul><li><a href="tel:+302102824999">+30 210 28 24 999</a></li><li><a href="mailto:contact@blancgroup.gr">contact@blancgroup.gr</a></li><li data-i18n="c.addr">Ακακιών 52, Μαρούσι 151 25</li><li><a href="https://www.facebook.com/people/Blanc-Group-Real-Estate/61566338857827/" target="_blank" rel="noopener">Facebook</a></li></ul></div>
+    </div>
+    <div class="foot-big">BLANC</div>
+    <div class="foot-bottom"><span>© <span id="yr"></span> Blanc Group Real Estate</span><span data-i18n="ft.legal">Πολιτική απορρήτου · Όροι χρήσης · Cookies</span></div>
+  </div>
+</footer>
+
+<!-- Floating & overlays -->
+<a class="wa" href="https://wa.me/302102824999" target="_blank" rel="noopener" aria-label="WhatsApp"><svg><use href="#i-wa"/></svg></a>
+<nav class="mbar">
+  <a href="tel:+302102824999"><svg><use href="#i-phone"/></svg><span data-i18n="t.call">Κλήση</span></a>
+  <a href="https://wa.me/302102824999" target="_blank" rel="noopener" style="color:#1da851"><svg><use href="#i-wa"/></svg>WhatsApp</a>
+  <a href="#contact"><svg><use href="#i-cal"/></svg><span data-i18n="m.appt">Ραντεβού</span></a>
+</nav>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true">
+  <div class="modal-bg" data-close></div>
+  <div class="modal-panel" id="modalPanel"></div>
+</div>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="Favorites">
+  <div class="drawer-head"><h3 data-i18n="fav.t">Αγαπημένα</h3><button class="icon-btn" id="drawerClose"><svg><use href="#i-x"/></svg></button></div>
+  <div class="drawer-list" id="drawerList"></div>
+  <div style="padding:1.6rem;border-top:1px solid var(--line)"><a class="btn btn-dark" style="width:100%;justify-content:center" href="#contact" id="favContact" data-i18n="fav.cta">Ρωτήστε για τα αγαπημένα σας</a></div>
+</aside>
+
+<div class="toast" id="toast"><svg><use href="#i-check"/></svg><span id="toastText"></span></div>
+
+<script>
+/* ============ DATA ============ */
+const U = id => `https://images.unsplash.com/${id}?w=1400&q=75&auto=format&fit=crop`;
+const IMG = {
+  villa:['photo-1613490493576-7fde63acd811','photo-1600585154340-be6161a56a0c','photo-1600607687939-ce8a6c25118c','photo-1600566753190-17f0baa2a6c3'],
+  modern:['photo-1600596542815-ffad4c1539a9','photo-1600210492486-724fe5c67fb0','photo-1600607687939-ce8a6c25118c','photo-1564013799919-ab600027ffc6'],
+  maison:['photo-1512917774080-9991f1c4c750','photo-1600566753190-17f0baa2a6c3','photo-1600210492486-724fe5c67fb0'],
+  apt:['photo-1502672260266-1c1ef2d93688','photo-1522708323590-d24dbb6b0267','photo-1600210492486-724fe5c67fb0'],
+  house:['photo-1570129477492-45c003edd2be','photo-1568605114967-8130f3a36994','photo-1522708323590-d24dbb6b0267'],
+  land:['photo-1500382017468-9049fed747ef','photo-1500530855697-b586d89ba3ee'],
+  shop:['photo-1441986300917-64674bd600d8','photo-1555529669-e69e7aa0ba9a'],
+  island:['photo-1570077188670-e3a8d69ac5ff','photo-1533104816931-20fa691ff6ca','photo-1564013799919-ab600027ffc6'],
+};
+
+const AREAS = {
+  glyfada:{el:'Γλυφάδα',en:'Glyfada',img:'photo-1600585154340-be6161a56a0c',ppsqm:5200},
+  voula:{el:'Βούλα',en:'Voula',img:'photo-1613977257363-707ba9348227',ppsqm:5000},
+  vari:{el:'Βάρη – Βάρκιζα',en:'Vari – Varkiza',img:'photo-1600596542815-ffad4c1539a9',ppsqm:4300},
+  cyclades:{el:'Κυκλάδες',en:'Cyclades',img:'photo-1570077188670-e3a8d69ac5ff',ppsqm:4500},
+  marousi:{el:'Μαρούσι',en:'Marousi',img:'photo-1502672260266-1c1ef2d93688',ppsqm:3600},
+  melissia:{el:'Μελίσσια',en:'Melissia',img:'photo-1570129477492-45c003edd2be',ppsqm:3000},
+  gizi:{el:'Γκύζη – Πεδίον Άρεως',en:'Gizi – Pedion Areos',img:'photo-1522708323590-d24dbb6b0267',ppsqm:2100},
+};
+const TYPES = {
+  villa:{el:'Βίλα',en:'Villa'}, maisonette:{el:'Μεζονέτα',en:'Maisonette'}, apartment:{el:'Διαμέρισμα',en:'Apartment'},
+  house:{el:'Μονοκατοικία',en:'Detached house'}, land:{el:'Οικόπεδο',en:'Land plot'}, shop:{el:'Κατάστημα',en:'Shop'}
+};
+
+/* Demo set — titles/sqm/prices mirror publicly indexed blancgroup.gr listings; extra details are illustrative. */
+const LISTINGS = [
+  {id:'vari-530',deal:'sale',type:'maisonette',area:'vari',price:7500000,sqm:530,beds:5,baths:5,year:2019,energy:'A+',imgs:IMG.modern,feat:true,tag:'Exclusive',
+   feats:['pool','garden','sea','parking','alarm','smart'],
+   d:{el:'Εντυπωσιακή μεζονέτα σε προνομιακό σημείο της Βάρκιζας. Ευρύχωροι χώροι υποδοχής που ανοίγουν σε ιδιωτικό κήπο με πισίνα, πέντε master υπνοδωμάτια και θέα προς τον Σαρωνικό.',en:'A striking maisonette in a prime Varkiza location. Generous living areas opening onto a private garden with pool, five en-suite bedrooms and views over the Saronic Gulf.'}},
+  {id:'voula-370',deal:'sale',type:'villa',area:'voula',price:880000,sqm:370,beds:4,baths:3,year:2008,energy:'B',imgs:IMG.villa,feat:true,tag:'New',
+   feats:['garden','parking','fireplace','storage'],
+   d:{el:'Βίλα 370 τ.μ. σε ήσυχο δρόμο της Βούλας, κοντά σε σχολεία και θάλασσα. Τέσσερα υπνοδωμάτια, αυτόνομη θέρμανση, κήπος και θέσεις στάθμευσης.',en:'A 370 sqm villa on a quiet street in Voula, close to schools and the sea. Four bedrooms, independent heating, garden and parking.'}},
+  {id:'glyfada-186',deal:'sale',type:'maisonette',area:'glyfada',price:1300000,sqm:186,beds:3,baths:3,year:2022,energy:'A',imgs:IMG.maison,feat:true,
+   feats:['new','parking','sea','smart','storage'],
+   d:{el:'Νεόδμητη μεζονέτα 186 τ.μ. στη Γλυφάδα με premium προδιαγραφές, μεγάλες βεράντες και άνετη πρόσβαση σε μαρίνα, αγορά και παραλία.',en:'A newly built 186 sqm maisonette in Glyfada with premium specifications, large terraces and easy access to the marina, shops and beach.'}},
+  {id:'cyc-villa',deal:'sale',type:'villa',area:'cyclades',price:1150000,sqm:210,beds:4,baths:4,year:2021,energy:'A',imgs:IMG.island,tag:'Golden Visa',
+   feats:['pool','sea','new','furnished'],
+   d:{el:'Κυκλαδίτικη βίλα με πισίνα υπερχείλισης και πανοραμική θέα στο Αιγαίο. Ιδανική ως εξοχική κατοικία ή επένδυση βραχυχρόνιας μίσθωσης.',en:'A Cycladic villa with an infinity pool and panoramic Aegean views. Ideal as a holiday home or a short-let investment.'}},
+  {id:'melissia-680',deal:'sale',type:'land',area:'melissia',price:700000,sqm:680,imgs:IMG.land,
+   feats:['buildable','corner'],
+   d:{el:'Οικόπεδο 680 τ.μ. εντός σχεδίου σε περιοχή αμιγούς κατοικίας. Κατάλληλο για ανέγερση πολυτελούς μονοκατοικίας ή μεζονετών.',en:'A 680 sqm buildable plot in a purely residential zone. Suitable for a luxury detached home or maisonettes.'}},
+  {id:'land-666',deal:'sale',type:'land',area:'vari',price:700000,sqm:666,imgs:IMG.land,
+   feats:['buildable','sea'],
+   d:{el:'Οικόπεδο 666 τ.μ. με ήπια κλίση και ανοιχτό ορίζοντα. Ιδανικό για αναπτυξιακό ή ιδιωτικό έργο.',en:'A 666 sqm plot with a gentle slope and open views. Ideal for a development or a private project.'}},
+  {id:'gizi-shop',deal:'sale',type:'shop',area:'gizi',price:170000,sqm:50,baths:1,year:1975,energy:'D',imgs:IMG.shop,
+   feats:['street','leased'],
+   d:{el:'Ισόγειο κατάστημα 50 τ.μ. με βιτρίνα σε εμπορικό δρόμο. Επενδυτική ευκαιρία με σταθερή απόδοση.',en:'A 50 sqm street-level shop with display frontage on a commercial street. An investment opportunity with steady yield.'}},
+  {id:'house-120',deal:'rent',type:'house',area:'melissia',price:1200,sqm:120,beds:3,baths:2,year:1998,energy:'C',imgs:IMG.house,
+   feats:['garden','parking','pets'],
+   d:{el:'Μονοκατοικία 120 τ.μ. προς ενοικίαση με κήπο, σε πράσινη και ήσυχη γειτονιά. Διαθέσιμη άμεσα.',en:'A 120 sqm detached house for rent with a garden, in a green and quiet neighbourhood. Available now.'}},
+  {id:'marousi-apt',deal:'rent',type:'apartment',area:'marousi',price:1450,sqm:95,beds:2,baths:2,year:2016,energy:'B+',imgs:IMG.apt,
+   feats:['furnished','parking','storage','metro'],
+   d:{el:'Επιπλωμένο διαμέρισμα 95 τ.μ. κοντά στο μετρό και στα επιχειρηματικά κέντρα του Αμαρουσίου.',en:'A furnished 95 sqm apartment near the metro and Marousi\'s business districts.'}},
+];
+
+const FEATS = {
+  pool:{el:'Πισίνα',en:'Pool'},garden:{el:'Κήπος',en:'Garden'},sea:{el:'Θέα θάλασσα',en:'Sea view'},parking:{el:'Στάθμευση',en:'Parking'},
+  alarm:{el:'Συναγερμός',en:'Alarm'},smart:{el:'Smart home',en:'Smart home'},fireplace:{el:'Τζάκι',en:'Fireplace'},storage:{el:'Αποθήκη',en:'Storage'},
+  new:{el:'Νεόδμητο',en:'New build'},furnished:{el:'Επιπλωμένο',en:'Furnished'},buildable:{el:'Εντός σχεδίου',en:'Buildable'},corner:{el:'Γωνιακό',en:'Corner plot'},
+  street:{el:'Βιτρίνα',en:'Street front'},leased:{el:'Μισθωμένο',en:'Tenanted'},pets:{el:'Κατοικίδια ΟΚ',en:'Pets OK'},metro:{el:'Κοντά σε μετρό',en:'Near metro'}
+};
+
+const SERVICES = [
+  {el:['Αγορά ακινήτου','Σας φέρνουμε μόνο ό,τι ταιριάζει στα κριτήριά σας — και σας προστατεύουμε στη διαπραγμάτευση και στον νομικό έλεγχο.'],en:['Buying','We only show you what matches your brief — and protect you through negotiation and legal due diligence.'],href:'#properties'},
+  {el:['Πώληση ακινήτου','Τεκμηριωμένη τιμολόγηση, επαγγελματική φωτογράφιση και προβολή σε Έλληνες και ξένους αγοραστές.'],en:['Selling','Evidence-based pricing, professional photography and exposure to Greek and international buyers.'],href:'#valuation'},
+  {el:['Μισθώσεις','Έλεγχος ενοικιαστών, συμβόλαια, παράδοση-παραλαβή. Για ιδιοκτήτες και ενοικιαστές.'],en:['Lettings','Tenant screening, contracts and handover — for landlords and tenants alike.'],href:'#properties'},
+  {el:['Golden Visa','Ολοκληρωμένη υποστήριξη για άδεια διαμονής μέσω επένδυσης σε ακίνητο.'],en:['Golden Visa','End-to-end support for residency through real estate investment.'],href:'#golden-visa'},
+  {el:['Επενδύσεις & οικόπεδα','Ανάλυση απόδοσης, αξιοποίηση οικοπέδων και επαγγελματικών χώρων.'],en:['Investments & land','Yield analysis, land and commercial property opportunities.'],href:'#contact'},
+  {el:['Νησιά & εξοχικά','Κατοικίες και οικόπεδα στις Κυκλάδες, με γνώση των τοπικών ιδιαιτεροτήτων.'],en:['Islands & holiday homes','Homes and land across the Cyclades, with local know-how.'],href:'#areas'},
+];
+const PROCESS = [
+  {el:['Γνωριμία','Καταγράφουμε ανάγκες, προϋπολογισμό και χρονοδιάγραμμα.'],en:['Discovery','We map your needs, budget and timeline.']},
+  {el:['Επιλογή','Λαμβάνετε shortlist ακινήτων — όχι δεκάδες άσχετες αγγελίες.'],en:['Shortlist','You receive a curated shortlist — not dozens of irrelevant ads.']},
+  {el:['Επισκέψεις','Οργανωμένες επισκέψεις, ή βιντεοκλήση για όσους είναι εκτός Ελλάδας.'],en:['Viewings','Organised viewings, or video tours if you are abroad.']},
+  {el:['Συμβόλαιο','Συντονίζουμε δικηγόρο, μηχανικό και συμβολαιογράφο ως την παράδοση κλειδιών.'],en:['Closing','We coordinate lawyer, engineer and notary through to key handover.']},
+];
+
+/* ============ I18N ============ */
+const T = {
+ en:{
+  'nav.props':'Properties','nav.areas':'Areas','nav.services':'Services','nav.val':'Valuation','nav.contact':'Contact','nav.cta':'Free valuation',
+  'hero.eyebrow':'Real Estate · Athens & the Greek Islands','hero.l1':'The home that','hero.l2':'<em>fits you,</em>','hero.l3':'without the noise.',
+  'hero.sub':'Curated homes, villas, land and commercial spaces — from the Athens Riviera to the Cyclades. With a dedicated advisor from first viewing to signed contract.',
+  'deal.sale':'Buy','deal.rent':'Rent','deal.all':'All','deal.sale2':'For sale',
+  'f.where':'Location','f.anyArea':'All areas','f.type':'Type','f.anyType':'All types','f.budget':'Budget','f.anyBudget':'No limit','f.search':'Search',
+  'hero.m1':'active listings','hero.m2':'service','hero.m3b':'Marousi','hero.m3':'HQ, 52 Akakion St.','hero.scroll':'Scroll',
+  'p.eyebrow':'Featured properties','p.title':'Homes with <em>character</em>','p.sub':'Filter in real time, save your favourites and book a viewing in one click.','p.more':'Browse all 250+ properties',
+  's.feat':'Featured','s.pasc':'Price ↑','s.pdesc':'Price ↓','s.size':'Size ↓',
+  'sp.eyebrow':'Property of the week','sp.title':'A 530 sqm maisonette in <em>Varkiza</em>','sp.text':'A rare residence on the Athens Riviera — five bedrooms, private outdoor spaces and the sea moments away.','sp.cta':'View property','sp.cta2':'Private tour',
+  'u.sqm':'sqm','u.beds':'bedrooms','u.price':'price',
+  'a.eyebrow':'Areas','a.title':'From the <em>Riviera</em> to the Cyclades','a.sub':'We know every neighbourhood we work in. Pick an area to see available homes instantly.',
+  'sv.eyebrow':'Services','sv.title':'One partner, the <em>whole</em> journey',
+  'v.eyebrow':'For owners','v.title':'What is your <em>property worth?</em>','v.sub':'Get an indicative price range in 60 seconds. Then one of our advisors sends you a free, evidence-based valuation with local comparables.',
+  'v.p1':'No commitment','v.p1t':'The valuation is free and confidential.','v.p2':'Real comparables','v.p2t':'Based on recent transactions and asking prices.','v.p3':'A selling strategy','v.p3t':'Photography, exposure to Greek & international buyers, negotiation.',
+  'v.s1':'What type of property?','v.s2':'Where is it?','v.s3':'A few more details','v.sqm':'Size (sqm)','v.year':'Year built','v.old':'Before 1985','v.cond':'Condition','v.c1':'Renovated / excellent','v.c2':'Good condition','v.c3':'Needs renovation','v.sea':'Sea view','v.park':'Parking space',
+  'v.res':'Indicative value range','v.note':'Automated estimate using indicative prices per sqm — not a formal valuation. Leave your details for a detailed appraisal by an advisor.','v.send':'I want a detailed valuation','v.back':'Back','v.next':'Continue','v.again':'Start over',
+  'gv.title':'Residency through <em>real estate</em>','gv.text':'We guide non-EU investors through the whole process: choosing a qualifying property, working with lawyer and notary, tax number, bank account and application filing.','gv.cta':'Book a free consultation',
+  'gv.t1':'Attica, Thessaloniki, Mykonos, Santorini & islands over 3,100 residents','gv.t2':'Rest of Greece','gv.t3':'Commercial-to-residential conversion or listed buildings','gv.disc':'Indicative thresholds under Law 5100/2024 — confirm with your legal advisor before investing.',
+  'pr.eyebrow':'How we work','pr.title':'Four steps, <em>no</em> surprises',
+  't.eyebrow':'The team','t.title':'People, not <em>listings</em>','t.m1':'Stefanos Tsalos','t.m2':'Aggelos Papamikros',
+  't.m1t':'Sets the office strategy and personally handles major transactions and investment deals.','t.m2t':'Guides you from the first viewing to signing — with market knowledge and availability when you need it.',
+  't.call':'Call','t.j':'Careers','t.jt':'Join the team','t.jtx':'We are looking for real estate advisors who love great service.','t.jcta':'Send your CV',
+  'c.eyebrow':'Contact','c.title':'Let’s talk about your <em>next</em> move','c.tel':'Phone','c.office':'Office','c.addr':'52 Akakion St., Marousi 151 25','c.dir':'Directions',
+  'c.formt':'Send us a message','c.i1':'I want to buy','c.i2':'I want to sell','c.i3':'I want to rent','c.i4':'Golden Visa','c.name':'Full name','c.phone':'Phone','c.msg':'Message','c.msgph':'Area, budget, size, timeline…',
+  'c.gdpr':'I agree to the processing of my data in line with the Privacy Policy (GDPR).','c.send':'Send',
+  'ft.about':'Real estate agency based in Marousi. Sales and lettings of homes, land and commercial property in Athens and the islands.','ft.news':'New listings in your inbox','ft.sub':'Subscribe →','ft.land':'Land','ft.comm':'Commercial','ft.pm':'Property management','ft.team':'The team','ft.legal':'Privacy · Terms · Cookies',
+  'm.appt':'Book','fav.t':'Favourites','fav.cta':'Ask about your favourites','fav.empty':'Tap ♥ on any property to save it here.',
+  'card.photos':'photos','card.month':'/ month','results':'properties','none':'No properties match these filters. Try widening your search — or tell us what you need and we’ll find it off-market.',
+  'm.overview':'Overview','m.beds':'Bedrooms','m.baths':'Bathrooms','m.size':'Size','m.year':'Built','m.energy':'Energy class','m.book':'Book a viewing','m.when':'Pick a day','m.req':'Request viewing',
+  'm.calc':'Mortgage calculator','m.down':'Down payment','m.years':'Term','m.rate':'Rate','m.monthly':'Est. monthly','m.share':'Share','m.yrs':'yrs',
+  'toast.fav':'Saved to favourites','toast.unfav':'Removed from favourites','toast.sent':'Thank you! We’ll be in touch within the day.','toast.view':'Viewing requested — we’ll confirm by phone.','toast.copied':'Link copied',
+  'marq':['Glyfada','Voula','Vouliagmeni','Vari – Varkiza','Marousi','Kifisia','Melissia','Cyclades','Anafi','Golden Visa'],
+ }
+};
+let LANG = localStorage.getItem('blanc-lang') || 'el';
+const EL = {}; // captured greek defaults
+function t(k){ return LANG==='el' ? (EL[k] ?? k) : (T.en[k] ?? EL[k] ?? k); }
+const L = o => o[LANG] || o.el;
+const ELX = {'card.photos':'φωτογραφίες','card.month':'/ μήνα','results':'ακίνητα','none':'Δεν βρέθηκαν ακίνητα με αυτά τα φίλτρα. Διευρύνετε την αναζήτηση — ή πείτε μας τι ψάχνετε και θα το βρούμε εκτός αγοράς.',
+  'm.overview':'Περιγραφή','m.beds':'Υπνοδωμάτια','m.baths':'Μπάνια','m.size':'Εμβαδόν','m.year':'Κατασκευή','m.energy':'Ενεργειακή κλάση','m.book':'Κλείστε επίσκεψη','m.when':'Επιλέξτε ημέρα','m.req':'Αίτημα επίσκεψης',
+  'm.calc':'Υπολογισμός δανείου','m.down':'Προκαταβολή','m.years':'Διάρκεια','m.rate':'Επιτόκιο','m.monthly':'Εκτ. μηνιαία δόση','m.share':'Κοινοποίηση','m.yrs':'έτη',
+  'toast.fav':'Προστέθηκε στα αγαπημένα','toast.unfav':'Αφαιρέθηκε από τα αγαπημένα','toast.sent':'Ευχαριστούμε! Θα επικοινωνήσουμε μαζί σας εντός της ημέρας.','toast.view':'Το αίτημα στάλθηκε — θα επιβεβαιώσουμε τηλεφωνικά.','toast.copied':'Ο σύνδεσμος αντιγράφηκε',
+  'fav.empty':'Πατήστε ♥ σε όποιο ακίνητο θέλετε για να το αποθηκεύσετε εδώ.','v.again':'Νέα εκτίμηση',
+  'marq':['Γλυφάδα','Βούλα','Βουλιαγμένη','Βάρη – Βάρκιζα','Μαρούσι','Κηφισιά','Μελίσσια','Κυκλάδες','Ανάφη','Golden Visa']};
+
+function captureGreek(){
+  document.querySelectorAll('[data-i18n]').forEach(n=>{ if(!(n.dataset.i18n in EL)) EL[n.dataset.i18n]=n.textContent; });
+  document.querySelectorAll('[data-i18n-html]').forEach(n=>{ EL[n.dataset.i18nHtml]=n.innerHTML; });
+  document.querySelectorAll('[data-i18n-ph]').forEach(n=>{ EL[n.dataset.i18nPh]=n.placeholder; });
+  Object.assign(EL, ELX);
+}
+function applyLang(){
+  document.documentElement.lang = LANG;
+  document.querySelectorAll('[data-i18n]').forEach(n=> n.textContent = t(n.dataset.i18n));
+  document.querySelectorAll('[data-i18n-html]').forEach(n=> n.innerHTML = t(n.dataset.i18nHtml));
+  document.querySelectorAll('[data-i18n-ph]').forEach(n=> n.placeholder = t(n.dataset.i18nPh));
+  document.querySelectorAll('[data-lang]').forEach(b=> b.classList.toggle('active', b.dataset.lang===LANG));
+  buildSelects(); buildMarquee(); buildAreas(); buildServices(); buildProcess(); buildValOptions(); render(); renderDrawer();
+  if(document.getElementById('modal').classList.contains('open') && current) openModal(current.id, true);
+}
+
+/* ============ HELPERS ============ */
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const fmt = n => '€' + Math.round(n).toLocaleString(LANG==='el'?'el-GR':'en-GB');
+const short = n => n>=1e6 ? '€'+(n/1e6).toFixed(n%1e6?1:0).replace('.',LANG==='el'?',':'.')+'M' : fmt(n);
+const img = (id,w=1400) => `<img src="${U(id).replace('w=1400','w='+w)}" alt="" loading="lazy" onerror="this.remove()">`;
+function toast(msg){ $('#toastText').textContent=msg; const el=$('#toast'); el.classList.add('show'); clearTimeout(toast._t); toast._t=setTimeout(()=>el.classList.remove('show'),2600); }
+const title = l => `${L(TYPES[l.type])} ${l.sqm} ${LANG==='el'?'τ.μ.':'sqm'}`;
+
+/* ============ FAVOURITES ============ */
+let favs = new Set(JSON.parse(localStorage.getItem('blanc-favs')||'[]'));
+function saveFavs(){ localStorage.setItem('blanc-favs', JSON.stringify([...favs])); const c=$('#favCount'); c.textContent=favs.size; c.classList.toggle('show', favs.size>0); renderDrawer(); }
+function toggleFav(id, btn){
+  favs.has(id) ? favs.delete(id) : favs.add(id);
+  const on = favs.has(id);
+  $$(`.fav[data-fav="${id}"]`).forEach(b=>{ b.classList.toggle('on',on); b.classList.remove('pop'); void b.offsetWidth; b.classList.add('pop'); });
+  toast(t(on?'toast.fav':'toast.unfav')); saveFavs();
+}
+function renderDrawer(){
+  const list = LISTINGS.filter(l=>favs.has(l.id));
+  $('#drawerList').innerHTML = list.length ? list.map(l=>`
+    <div class="mini" data-open="${l.id}"><div class="ph">${img(l.imgs[0],300)}</div>
+    <div><b>${title(l)}</b><small>${L(AREAS[l.area])} · ${l.deal==='rent'?fmt(l.price)+' '+t('card.month'):fmt(l.price)}</small></div>
+    <button class="fav on" data-fav="${l.id}" style="position:static"><svg><use href="#i-heart"/></svg></button></div>`).join('')
+    : `<p style="color:var(--mute);padding:2rem 0">${t('fav.empty')}</p>`;
+}
+
+/* ============ LISTINGS ============ */
+const state = {deal:'all', type:'', area:'', max:0, sort:'feat'};
+function buildSelects(){
+  const typeOpts = `<option value="">${t('f.anyType')}</option>` + Object.entries(TYPES).map(([k,v])=>`<option value="${k}">${L(v)}</option>`).join('');
+  const areaOpts = `<option value="">${t('f.anyArea')}</option>` + Object.entries(AREAS).map(([k,v])=>`<option value="${k}">${L(v)}</option>`).join('');
+  ['#sType','#fType'].forEach(s=>{ const v=$(s).value; $(s).innerHTML=typeOpts; $(s).value=v; });
+  ['#sArea','#fArea'].forEach(s=>{ const v=$(s).value; $(s).innerHTML=areaOpts; $(s).value=v; });
+  $('#fType').value=state.type; $('#fArea').value=state.area;
+}
+function render(){
+  let list = LISTINGS.filter(l =>
+    (state.deal==='all'||l.deal===state.deal) && (!state.type||l.type===state.type) && (!state.area||l.area===state.area) &&
+    (!state.max || l.deal==='rent' || (state.max===99999999 ? l.price>1500000 : l.price<=state.max)));
+  const s = state.sort;
+  list.sort((a,b)=> s==='pasc'?a.price-b.price : s==='pdesc'?b.price-a.price : s==='size'?b.sqm-a.sqm : (b.feat?1:0)-(a.feat?1:0));
+  $('#count').innerHTML = `<b>${list.length}</b> ${t('results')}`;
+  $('#grid').innerHTML = list.length ? list.map((l,i)=>`
+    <article class="card" data-open="${l.id}" style="animation-delay:${i*60}ms">
+      <div class="card-media">${img(l.imgs[0],900)}
+        <div class="tags"><span class="tag ${l.deal==='rent'?'sand':'dark'}">${t(l.deal==='rent'?'deal.rent':'deal.sale2')}</span>${l.tag?`<span class="tag">${l.tag}</span>`:''}</div>
+        <button class="fav ${favs.has(l.id)?'on':''}" data-fav="${l.id}" aria-label="favourite"><svg><use href="#i-heart"/></svg></button>
+        <span class="card-photos"><svg width="16" height="16"><use href="#i-cam"/></svg>${l.imgs.length}</span>
+      </div>
+      <div class="card-body">
+        <div class="card-loc">${L(AREAS[l.area])}</div>
+        <h3 class="card-title">${title(l)}</h3>
+        <div class="card-specs">
+          <span><svg><use href="#i-area"/></svg>${l.sqm} ${t('u.sqm')}</span>
+          ${l.beds?`<span><svg><use href="#i-bed"/></svg>${l.beds}</span>`:''}
+          ${l.baths?`<span><svg><use href="#i-bath"/></svg>${l.baths}</span>`:''}
+          ${l.energy?`<span>⚡ ${l.energy}</span>`:''}
+        </div>
+        <div class="card-foot"><span class="price">${fmt(l.price)} ${l.deal==='rent'?`<small>${t('card.month')}</small>`:''}</span>
+          ${l.deal==='sale'?`<span class="ppsqm">${fmt(l.price/l.sqm)}/${t('u.sqm')}</span>`:''}</div>
+      </div>
+    </article>`).join('') : `<div class="empty">${t('none')}</div>`;
+}
+
+/* ============ MODAL ============ */
+let current=null, gi=0;
+function slotDays(){
+  const out=[], d=new Date(); let added=0;
+  while(added<8){ d.setDate(d.getDate()+1); if(d.getDay()===0) continue; added++;
+    out.push(`<button type="button" class="slot ${added===1?'sel':''}">${d.toLocaleDateString(LANG==='el'?'el-GR':'en-GB',{weekday:'short'})}<b>${d.getDate()}</b>${d.toLocaleDateString(LANG==='el'?'el-GR':'en-GB',{month:'short'})}</button>`); }
+  return out.join('');
+}
+function openModal(id, keep){
+  const l = LISTINGS.find(x=>x.id===id); if(!l) return; current=l; if(!keep) gi=0;
+  const E = ['A+','A','B+','B','C','D','E','F','G'], EC=['#0a8f4a','#2aa457','#6dbb3c','#b5cf2b','#f2d21b','#f5a623','#ee7d22','#e2501d','#c81e1e'];
+  $('#modalPanel').innerHTML = `
+    <button class="modal-close" data-close aria-label="close"><svg width="20" height="20"><use href="#i-x"/></svg></button>
+    <div class="gallery">${l.imgs.map((m,i)=>img(m,2000).replace('<img','<img class="'+(i===gi?'on':'')+'"')).join('')}
+      <span class="g-count"><span id="gIdx">${gi+1}</span> / ${l.imgs.length}</span>
+      <div class="g-nav"><button data-g="-1" aria-label="prev"><svg width="20" height="20"><use href="#i-left"/></svg></button><button data-g="1" aria-label="next"><svg width="20" height="20"><use href="#i-right"/></svg></button></div>
+    </div>
+    <div class="m-body">
+      <div>
+        <p class="eyebrow">${L(AREAS[l.area])} · ${t(l.deal==='rent'?'deal.rent':'deal.sale2')} · REF ${l.id.toUpperCase()}</p>
+        <h2>${title(l)}</h2>
+        <div class="m-specs">
+          <div><small>${t('m.size')}</small><b>${l.sqm} ${t('u.sqm')}</b></div>
+          <div><small>${t('m.beds')}</small><b>${l.beds??'—'}</b></div>
+          <div><small>${t('m.baths')}</small><b>${l.baths??'—'}</b></div>
+          <div><small>${t('m.year')}</small><b>${l.year??'—'}</b></div>
+        </div>
+        <p class="eyebrow" style="color:var(--mute);margin-bottom:.6rem">${t('m.overview')}</p>
+        <p class="m-desc">${L(l.d)}</p>
+        <div class="feats">${l.feats.map(f=>`<span>${L(FEATS[f])}</span>`).join('')}</div>
+        ${l.energy?`<p class="eyebrow" style="color:var(--mute);margin-top:2rem">${t('m.energy')}</p><div class="energy">${E.map((e,i)=>`<i class="${e===l.energy?'on':''}" style="background:${EC[i]}">${e}</i>`).join('')}</div>`:''}
+      </div>
+      <aside class="side">
+        <div class="box">
+          <div class="m-price">${fmt(l.price)} ${l.deal==='rent'?`<small style="font-size:.9rem;color:var(--mute)">${t('card.month')}</small>`:''}</div>
+          ${l.deal==='sale'?`<p style="color:var(--mute);font-size:.85rem">${fmt(l.price/l.sqm)} / ${t('u.sqm')}</p>`:''}
+          <h4 style="margin-top:1.4rem">${t('m.book')}</h4>
+          <p style="font-size:.78rem;color:var(--mute);margin-bottom:.5rem">${t('m.when')}</p>
+          <div class="slots">${slotDays()}</div>
+          <form class="form-grid" id="viewForm">
+            <div class="inp"><label>${t('c.name')}</label><input required></div>
+            <div class="inp"><label>${t('c.phone')}</label><input type="tel" required></div>
+            <button class="btn btn-dark" style="grid-column:1/-1;justify-content:center"><svg><use href="#i-cal"/></svg>${t('m.req')}</button>
+          </form>
+          <div class="share" style="margin-top:.6rem">
+            <a class="btn btn-light" href="https://wa.me/302102824999?text=${encodeURIComponent('REF '+l.id.toUpperCase()+' — '+title(l))}" target="_blank" rel="noopener"><svg style="color:#25D366"><use href="#i-wa"/></svg>WhatsApp</a>
+            <button class="btn btn-light" data-share><svg><use href="#i-share"/></svg>${t('m.share')}</button>
+            <button class="btn btn-light fav ${favs.has(l.id)?'on':''}" data-fav="${l.id}" style="position:static;width:auto;height:auto;border-radius:999px;flex:0"><svg><use href="#i-heart"/></svg></button>
+          </div>
+        </div>
+        ${l.deal==='sale'?`<div class="box" id="calc">
+          <h4>${t('m.calc')}</h4>
+          <div class="calc-row"><span>${t('m.down')}</span><span id="cDownV"></span></div><input type="range" id="cDown" min="10" max="70" value="30">
+          <div class="calc-row"><span>${t('m.years')}</span><span id="cYrsV"></span></div><input type="range" id="cYrs" min="5" max="35" value="25">
+          <div class="calc-row"><span>${t('m.rate')}</span><span id="cRateV"></span></div><input type="range" id="cRate" min="2" max="7" step="0.1" value="3.9">
+          <div class="calc-out"><span style="font-size:.85rem;color:var(--mute)">${t('m.monthly')}</span><b id="cOut"></b></div>
+        </div>`:''}
+      </aside>
+    </div>`;
+  if(!keep){ $('#modal').classList.add('open'); document.body.style.overflow='hidden'; $('#modalPanel').scrollTop=0; history.replaceState(null,'','#p='+id); }
+  calc();
+}
+function closeModal(){ $('#modal').classList.remove('open'); document.body.style.overflow=''; current=null; history.replaceState(null,'',' '); }
+function gallery(dir){ const ims=$$('.gallery img'); if(!ims.length) return; gi=(gi+dir+current.imgs.length)%current.imgs.length; $$('.gallery img').forEach((m,i)=>m.classList.toggle('on',i===gi)); $('#gIdx').textContent=gi+1; }
+function calc(){
+  if(!current || current.deal!=='sale' || !$('#cDown')) return;
+  const dp=+$('#cDown').value, yrs=+$('#cYrs').value, rate=+$('#cRate').value;
+  const P=current.price*(1-dp/100), r=rate/100/12, n=yrs*12, m=P*r/(1-Math.pow(1+r,-n));
+  $('#cDownV').textContent=`${dp}% · ${fmt(current.price*dp/100)}`; $('#cYrsV').textContent=`${yrs} ${t('m.yrs')}`; $('#cRateV').textContent=rate.toFixed(1)+'%'; $('#cOut').textContent=fmt(m);
+}
+
+/* ============ SECTIONS ============ */
+function buildMarquee(){ const items=t('marq'); const html=items.map(i=>`<span>${i}</span>`).join(''); $('#marquee').innerHTML=html+html; }
+function buildAreas(){
+  const order=['vari','glyfada','voula','cyclades','marousi','melissia','gizi'];
+  $('#areaGrid').innerHTML = order.slice(0,6).map(k=>{ const a=AREAS[k], n=LISTINGS.filter(l=>l.area===k).length;
+    return `<div class="area" data-area="${k}">${img(a.img,1200)}<div class="area-info"><div><h3>${L(a)}</h3><span>${n} ${t('results')}</span></div><span class="arrow"><svg width="18" height="18"><use href="#i-arrow"/></svg></span></div></div>`; }).join('');
+}
+function buildServices(){ $('#services-grid').innerHTML = SERVICES.map((s,i)=>`<div class="service"><span class="num">0${i+1}</span><h3>${L(s)[0]}</h3><p>${L(s)[1]}</p><a href="${s.href}">${LANG==='el'?'Περισσότερα':'Learn more'} <svg width="16" height="16"><use href="#i-arrow"/></svg></a></div>`).join(''); }
+function buildProcess(){ $('#processGrid').innerHTML = PROCESS.map((p,i)=>`<div class="pstep"><div class="n">0${i+1}</div><h4>${L(p)[0]}</h4><p>${L(p)[1]}</p></div>`).join(''); }
+
+/* ============ VALUATION ============ */
+const V = {step:0, type:'apartment', area:'glyfada'};
+const VTYPE = {apartment:1, maisonette:1.08, house:1.12, villa:1.25};
+function buildValOptions(){
+  $('[data-key="type"]').innerHTML = Object.keys(VTYPE).map(k=>`<button type="button" class="opt ${V.type===k?'sel':''}" data-v="${k}">${L(TYPES[k])}</button>`).join('');
+  $('[data-key="area"]').innerHTML = Object.entries(AREAS).map(([k,a])=>`<button type="button" class="opt ${V.area===k?'sel':''}" data-v="${k}">${L(a)}</button>`).join('');
+  setStep(V.step);
+}
+function setStep(s){
+  V.step=s; $$('.vstep').forEach(v=>v.classList.toggle('active', +v.dataset.step===s));
+  $$('.steps i').forEach((b,i)=>b.classList.toggle('on', i<=s));
+  $('#vBack').style.visibility = s>0 ? 'visible':'hidden';
+  $('#vNext').textContent = s===3 ? t('v.again') : t('v.next');
+  if(s===3){
+    const sqm=Math.max(20,+$('#vSqm').value||100);
+    let v = AREAS[V.area].ppsqm * sqm * VTYPE[V.type] * +$('#vYear').value * +$('#vCond').value;
+    if($('#vSea').checked) v*=1.12; if($('#vPark').checked) v*=1.04;
+    const lo=Math.round(v*.92/5000)*5000, hi=Math.round(v*1.08/5000)*5000;
+    $('#vRange').textContent = `${short(lo)} – ${short(hi)}`;
+  }
+}
+
+/* ============ EVENTS ============ */
+document.addEventListener('click', e=>{
+  const fav=e.target.closest('[data-fav]'); if(fav){ e.stopPropagation(); toggleFav(fav.dataset.fav, fav); return; }
+  const op=e.target.closest('[data-open]'); if(op){ closeDrawer(); openModal(op.dataset.open); return; }
+  if(e.target.closest('[data-close]')){ closeModal(); return; }
+  const g=e.target.closest('[data-g]'); if(g){ gallery(+g.dataset.g); return; }
+  const sl=e.target.closest('.slot'); if(sl){ $$('.slot').forEach(s=>s.classList.remove('sel')); sl.classList.add('sel'); return; }
+  if(e.target.closest('[data-share]')){ const url=location.href; (navigator.share?navigator.share({title:document.title,url}):navigator.clipboard.writeText(url).then(()=>toast(t('toast.copied')))).catch(()=>{}); return; }
+  const ar=e.target.closest('[data-area]'); if(ar){ state.area=ar.dataset.area; state.deal='all'; syncChips(); buildSelects(); render(); $('#properties').scrollIntoView(); return; }
+  const lg=e.target.closest('[data-lang]'); if(lg){ LANG=lg.dataset.lang; localStorage.setItem('blanc-lang',LANG); applyLang(); return; }
+  const fd=e.target.closest('[data-fdeal]'); if(fd){ state.deal=fd.dataset.fdeal; syncChips(); render(); return; }
+  const hd=e.target.closest('[data-deal]'); if(hd){ $$('[data-deal]').forEach(b=>b.classList.toggle('active',b===hd)); return; }
+  const vo=e.target.closest('.vstep .opt'); if(vo){ const k=vo.parentElement.dataset.key; V[k]=vo.dataset.v; vo.parentElement.querySelectorAll('.opt').forEach(o=>o.classList.toggle('sel',o===vo)); setTimeout(()=>setStep(V.step+1),220); return; }
+  const it=e.target.closest('#intent .opt'); if(it){ $$('#intent .opt').forEach(o=>o.classList.toggle('sel',o===it)); return; }
+  if(e.target.closest('.mmenu a')){ $('#mmenu').classList.remove('open'); }
+});
+function syncChips(){ $$('[data-fdeal]').forEach(c=>c.classList.toggle('active',c.dataset.fdeal===state.deal)); }
+$('#fType').onchange=e=>{state.type=e.target.value;render()};
+$('#fArea').onchange=e=>{state.area=e.target.value;render()};
+$('#fSort').onchange=e=>{state.sort=e.target.value;render()};
+$('#heroSearch').onsubmit=e=>{ e.preventDefault(); const d=$('.search-tabs .active').dataset.deal;
+  Object.assign(state,{deal:d,type:$('#sType').value,area:$('#sArea').value,max:+$('#sBudget').value||0}); syncChips(); buildSelects(); render(); $('#properties').scrollIntoView(); };
+$('#vNext').onclick=()=> setStep(V.step===3?0:V.step+1);
+$('#vBack').onclick=()=> setStep(Math.max(0,V.step-1));
+document.addEventListener('input', e=>{ if(e.target.closest('#calc')) calc(); });
+document.addEventListener('submit', e=>{
+  const f=e.target; if(f.id==='heroSearch') return; e.preventDefault();
+  /* TODO: σύνδεση με CRM / email (π.χ. Formspree, HubSpot, Zoho) */
+  toast(t(f.id==='viewForm'?'toast.view':'toast.sent')); f.reset();
+});
+const openDrawer=()=>{$('#drawer').classList.add('open');$('#scrim').classList.add('on')}, closeDrawer=()=>{$('#drawer').classList.remove('open');$('#scrim').classList.remove('on')};
+$('#favBtn').onclick=openDrawer; $('#drawerClose').onclick=closeDrawer; $('#scrim').onclick=closeDrawer; $('#favContact').onclick=closeDrawer;
+$('#burger').onclick=()=>$('#mmenu').classList.toggle('open');
+document.addEventListener('keydown', e=>{ if(!current) { if(e.key==='Escape') closeDrawer(); return; } if(e.key==='Escape') closeModal(); if(e.key==='ArrowRight') gallery(1); if(e.key==='ArrowLeft') gallery(-1); });
+
+/* nav state + reveal */
+const nav=$('#nav');
+const onScroll=()=> nav.classList.toggle('scrolled', scrollY>40);
+addEventListener('scroll', onScroll, {passive:true}); onScroll();
+const io=new IntersectionObserver(es=>es.forEach(x=>{ if(x.isIntersecting){ x.target.classList.add('in'); io.unobserve(x.target);} }),{threshold:.12});
+$$('.reveal').forEach(r=>io.observe(r));
+
+/* init */
+$('#yr').textContent=new Date().getFullYear();
+captureGreek(); saveFavs(); applyLang();
+const deep = location.hash.match(/^#p=(.+)/); if(deep) openModal(deep[1]);
+</script>
+</body>
+</html>
