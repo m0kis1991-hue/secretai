@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<title>Χριστουγεννιάτικο Bazaar — Δέντρο</title>
+<link rel="stylesheet" href="fonts.css">
+<style>
+  :root{--paper:#f4ebdc;--red:#a8172d;--red-dk:#7d0f20;--green:#15402e;--green2:#1c5139;--gold:#c79a45;--gold-lt:#ecd08e;--ink:#2a1a14}
+  *{margin:0;padding:0;box-sizing:border-box}
+  @page{size:1240px 1754px;margin:0}
+  html,body{width:1240px;height:1754px}
+  .poster{position:relative;width:1240px;height:1754px;overflow:hidden;background:var(--paper);color:var(--ink);font-family:'Noto Serif Display',serif}
+  .layer{position:absolute;inset:0;width:100%;height:100%}
+  .content{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center}
+  .eyebrow{margin-top:92px;font-family:Commissioner,sans-serif;font-weight:600;font-size:19px;letter-spacing:.42em;color:var(--red)}
+  .t1{margin-top:20px;font-family:Commissioner,sans-serif;font-weight:800;font-size:64px;letter-spacing:.05em;color:var(--green);text-transform:uppercase;line-height:1}
+  .t2{margin-top:-8px;font-style:italic;font-weight:500;font-size:240px;line-height:1;letter-spacing:-.02em;color:var(--red)}
+
+  .tree{position:relative;margin-top:6px;display:flex;flex-direction:column;align-items:center}
+  .star{width:140px;height:135px;margin-bottom:-16px;position:relative;z-index:3}
+  .tier{position:relative;height:112px;margin-top:-6px;display:flex;align-items:center;justify-content:center;gap:30px;
+    color:var(--paper);font-size:43px;white-space:nowrap}
+  .tier .bgshape{position:absolute;inset:0;z-index:0}
+  .tier .nm,.tier .pr{position:relative;z-index:1}
+  .tier .nm{font-weight:400}
+  .tier .nm small{font-family:Commissioner,sans-serif;font-size:15px;font-weight:600;letter-spacing:.2em;color:var(--gold-lt);margin-left:14px;text-transform:uppercase;vertical-align:middle}
+  .tier .pr{font-weight:700;font-size:52px;color:var(--gold-lt);font-variant-numeric:lining-nums}
+  .tier .pr .e{font-size:.7em;font-weight:500;margin-left:1px}
+  .tier .pr .sep{font-weight:300;color:var(--gold);margin:0 8px}
+  .trunk{width:120px;height:64px;background:linear-gradient(90deg,#4d2a17,#6b3d22 50%,#4d2a17);position:relative;z-index:0;margin-top:-4px}
+
+  .info{margin-top:0;width:1050px;background:var(--red);color:var(--paper);display:grid;grid-template-columns:1fr 1fr 1fr;padding:26px 0 24px;position:relative}
+  .info::before,.info::after{content:"";position:absolute;top:0;bottom:0;width:26px;background:var(--paper)}
+  .info::before{left:-1px;clip-path:polygon(0 0,100% 50%,0 100%)}
+  .info::after{right:-1px;clip-path:polygon(100% 0,0 50%,100% 100%)}
+  .info div{text-align:center}
+  .info div+div{border-left:1px solid rgba(244,235,220,.35)}
+  .info small{display:block;font-family:Commissioner,sans-serif;font-size:15px;font-weight:700;letter-spacing:.38em;color:var(--gold-lt);margin-bottom:6px}
+  .info span{font-size:31px}
+  .bye{margin-top:46px;font-style:italic;font-weight:500;font-size:76px;color:var(--green)}
+  .bye b{color:var(--red);font-weight:500}
+</style>
+</head>
+<body>
+<div class="poster">
+  <svg class="layer" id="bg" viewBox="0 0 1240 1754"></svg>
+  <div class="content">
+    <div class="eyebrow">ΧΕΙΡΟΠΟΙΗΤΕΣ ΔΗΜΙΟΥΡΓΙΕΣ ΜΕ ΑΓΑΠΗ</div>
+    <div class="t1">Χριστουγεννιάτικο</div>
+    <div class="t2">Bazaar</div>
+    <div class="tree" id="tree">
+      <svg class="star" viewBox="0 0 120 116"><defs>
+        <linearGradient id="sg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6e2a8"/><stop offset=".5" stop-color="#d4a650"/><stop offset="1" stop-color="#9a6e25"/></linearGradient></defs>
+        <path id="starp" fill="url(#sg)" stroke="#8a611f" stroke-width="1.5"/></svg>
+    </div>
+    <div class="info">
+      <div><small>ΠΟΤΕ</small><span id="i-date"></span></div>
+      <div><small>ΩΡΕΣ</small><span id="i-time"></span></div>
+      <div><small>ΠΟΥ</small><span id="i-place"></span></div>
+    </div>
+    <div class="bye">Καλά Χριστούγεννα<b>!</b></div>
+  </div>
+  <svg class="layer" id="fx" viewBox="0 0 1240 1754" style="pointer-events:none;z-index:20"></svg>
+</div>
+<script src="config.js"></script>
+<script src="common.js"></script>
+<script>
+document.getElementById('starp').setAttribute('d',star5(60,62,56,23));
+// Order tiers from shortest to longest text so the price list itself forms the tree
+const order=["Αστέρι ρεσό","Δεντράκι ρεσό","Στρογγυλό βάζο","Πακέτο δώρων","Χειροποίητα γλυπτά","Ξύλινες κατασκευές","Κεριά"];
+const items=order.map(n=>ITEMS.find(i=>i.name===n)).filter(Boolean);
+const fmt=p=>p.split('·').map(s=>s.trim().replace('€','<span class="e">€</span>')).join('<span class="sep">/</span>');
+const tree=document.getElementById('tree');
+const W0=430,W1=1050,n=items.length, slant=34;
+items.forEach((it,i)=>{
+  const w=Math.round(W0+(W1-W0)*i/(n-1));
+  const t=document.createElement('div');t.className='tier';t.style.width=w+'px';
+  t.style.padding=`0 ${slant+26}px`;t.style.zIndex=10-i;
+  const sub=it.sub?`<small>${it.sub}</small>`:'';
+  t.innerHTML=`<svg class="bgshape" viewBox="0 0 ${w} 112" preserveAspectRatio="none">
+     <path d="M${slant+30},0 L${w-slant-30},0 L${w},102 Q${w},112 ${w-14},112 L14,112 Q0,112 0,102 Z" fill="${i%2?'#15402e':'#1a4a35'}"/>
+     <path d="M14,112 L${w-14},112" stroke="#0c2a1d" stroke-width="6"/>
+     <path d="M${slant+38},10 L${w-slant-38},10" stroke="rgba(236,208,142,.35)" stroke-width="1.2" stroke-dasharray="2 7"/>
+   </svg><span class="nm">${it.name}${sub}</span><span class="pr">${fmt(it.price)}</span>`;
+  tree.appendChild(t);
+});
+const trunk=document.createElement('div');trunk.className='trunk';tree.appendChild(trunk);
+document.getElementById('i-date').textContent=EVENT.date;
+document.getElementById('i-time').textContent=EVENT.time;
+document.getElementById('i-place').textContent=EVENT.place;
+
+// background: paper grain + falling snow dots + corner sprigs
+const bg=document.getElementById('bg'),R=rng(11);
+const defs=el('defs',{},bg);
+const gf=el('filter',{id:'grain'},defs);
+el('feTurbulence',{type:'fractalNoise',baseFrequency:'.75',numOctaves:3,seed:5},gf);
+el('feColorMatrix',{type:'matrix',values:'0 0 0 0 .35  0 0 0 0 .25  0 0 0 0 .15  0 0 0 .9 0'},gf);
+el('rect',{width:1240,height:1754,filter:'url(#grain)',opacity:.22},bg);
+const vg=el('radialGradient',{id:'vig',cx:.5,cy:.5,r:.75},defs);
+el('stop',{offset:.6,'stop-color':'#8a5a2a','stop-opacity':0},vg);el('stop',{offset:1,'stop-color':'#8a5a2a','stop-opacity':.22},vg);
+el('rect',{width:1240,height:1754,fill:'url(#vig)'},bg);
+// thin red border
+el('rect',{x:34,y:34,width:1172,height:1686,fill:'none',stroke:'#a8172d','stroke-width':3},bg);
+el('rect',{x:46,y:46,width:1148,height:1662,fill:'none',stroke:'#a8172d','stroke-width':1},bg);
+
+// fx: baubles on the tree tips, sparkles, sprigs
+document.fonts.ready.then(()=>{
+  const fx=document.getElementById('fx'),D=rng(99);
+  const dd=el('defs',{},fx);
+  const mk=(id,c0,c1,c2,c3)=>{const g=el('radialGradient',{id,cx:.35,cy:.3,r:.85},dd);[[0,c0],[.3,c1],[.75,c2],[1,c3]].forEach(([o,c])=>el('stop',{offset:o,'stop-color':c},g));};
+  mk('rball','#ff9a9a','#cc1a30','#740a16','#3a0309');mk('gball','#fff4d2','#e6c070','#a8782c','#4f3410');
+  mk('berry','#ff5a5f','#c4162a','#6a0812','#3a0309');
+  const sh=el('filter',{id:'sh',x:'-30%',y:'-30%',width:'160%',height:'160%'},dd);
+  el('feDropShadow',{dx:2,dy:5,stdDeviation:4,'flood-color':'#2a120a','flood-opacity':.35},sh);
+  const pr=document.querySelector('.poster').getBoundingClientRect();
+  document.querySelectorAll('.tier').forEach((t,i)=>{
+    if(i<2) return;
+    const b=t.getBoundingClientRect();
+    [[b.left+12,1],[b.right-12,-1]].forEach(([x,s],k)=>{
+      const y=b.bottom-pr.top+2, r=11+(i%3)*2, fill=(i+k)%2?'url(#gball)':'url(#rball)';
+      const g=el('g',{filter:'url(#sh)'},fx);
+      el('line',{x1:x,y1:y-6,x2:x,y2:y+8,stroke:'#8a611f','stroke-width':1.5},g);
+      el('rect',{x:x-4,y:y+6,width:8,height:6,rx:1.5,fill:'#b8893a'},g);
+      el('circle',{cx:x,cy:y+12+r,r,fill},g);
+      el('circle',{cx:x-r*.35,cy:y+12+r*.62,r:r*.22,fill:'#fff',opacity:.7},g);
+    });
+  });
+  // sprigs in corners
+  const pal={back:['#0e2c1f','#123624'],front:['#1a4a33','#205a3d','#2a6a49'],tip:'#5f9c74',stem:'#4a2d18'};
+  const c1=el('g',{filter:'url(#sh)'},fx);[[ -20,-20,40,300],[-20,-20,18,250],[-20,-20,66,230]].forEach(a=>pineBranch(c1,a[0],a[1],a[2],a[3],.85,D,0,pal));berries(c1,95,80,4,9,D);
+  const c2=el('g',{filter:'url(#sh)'},fx);[[1260,-20,140,300],[1260,-20,162,250],[1260,-20,114,230]].forEach(a=>pineBranch(c2,a[0],a[1],a[2],a[3],.85,D,0,pal));berries(c2,1145,80,4,9,D);
+  const c3=el('g',{filter:'url(#sh)'},fx);[[-20,1774,-30,250],[-20,1774,-58,220]].forEach(a=>pineBranch(c3,a[0],a[1],a[2],a[3],.8,D,0,pal));berries(c3,85,1680,3,8,D);
+  const c4=el('g',{filter:'url(#sh)'},fx);[[1260,1774,210,250],[1260,1774,238,220]].forEach(a=>pineBranch(c4,a[0],a[1],a[2],a[3],.8,D,0,pal));berries(c4,1155,1680,3,8,D);
+  // gold sparkles around the star
+  const s=document.querySelector('.star').getBoundingClientRect();const sx=s.left+60,sy=s.top+58;
+  [[-110,-20,12],[-80,40,7],[105,-30,10],[130,30,6],[-150,10,5],[160,-5,5]].forEach(([dx,dy,r])=>sparkle(fx,sx+dx,sy+dy,r,'#c79a45',.9));
+  document.body.dataset.ready=1;
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<title>Χριστουγεννιάτικο Bazaar — Classic</title>
+<link rel="stylesheet" href="fonts.css">
+<style>
+  :root{
+    --wine:#4a0b16; --wine-deep:#22040a; --gold:#d9b46a; --gold-lt:#f3dfae; --gold-dk:#9c7434; --cream:#f6ead2;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  @page{size:1240px 1754px;margin:0}
+  html,body{width:1240px;height:1754px;background:var(--wine-deep)}
+  .poster{position:relative;width:1240px;height:1754px;overflow:hidden;
+    background:
+      radial-gradient(ellipse 70% 45% at 50% 30%, #7a1626 0%, transparent 70%),
+      radial-gradient(ellipse 90% 70% at 50% 55%, #5a0e1b 0%, #34060f 70%, #1c0307 100%);
+    color:var(--cream);font-family:'Noto Serif Display',serif}
+  .layer{position:absolute;inset:0;width:100%;height:100%}
+  .frame{position:absolute;inset:46px;border:1.5px solid rgba(217,180,106,.75)}
+  .frame::after{content:"";position:absolute;inset:10px;border:.75px solid rgba(217,180,106,.45)}
+  .content{position:absolute;left:0;right:0;top:0;bottom:0;display:flex;flex-direction:column;align-items:center}
+
+  .eyebrow{margin-top:176px;font-family:Commissioner,sans-serif;font-weight:500;font-size:19px;letter-spacing:.42em;
+    color:var(--gold);text-transform:uppercase;display:flex;align-items:center;gap:22px}
+  .eyebrow i{display:block;width:70px;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+  .eyebrow i:last-child{transform:scaleX(-1)}
+  .t1{margin-top:26px;font-style:italic;font-weight:300;font-size:92px;line-height:1;letter-spacing:-.005em;color:var(--gold-lt)}
+  .t2{margin-top:-6px;font-weight:600;font-size:268px;line-height:.95;letter-spacing:-.02em;
+    background:linear-gradient(176deg,#fff3cf 0%,#f0d08c 22%,#c99a4b 46%,#8f6527 54%,#e7c57d 70%,#fff0c4 84%,#b88a3e 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    filter:drop-shadow(0 6px 14px rgba(0,0,0,.45))}
+  .orn{margin-top:18px}
+  .tag{margin-top:14px;font-style:italic;font-weight:300;font-size:36px;color:var(--cream);opacity:.9}
+
+  .list{margin-top:54px;width:800px}
+  .row{display:flex;align-items:baseline;height:84px;border-bottom:1px solid rgba(217,180,106,.22)}
+  .row:first-child{border-top:1px solid rgba(217,180,106,.22)}
+  .name{font-size:42px;font-weight:400;color:var(--cream);white-space:nowrap}
+  .sub{font-family:Commissioner,sans-serif;font-size:17px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-left:18px;white-space:nowrap}
+  .lead{flex:1;margin:0 20px;border-bottom:2px dotted rgba(217,180,106,.45);transform:translateY(-10px)}
+  .price{font-size:50px;font-weight:600;color:var(--gold-lt);font-variant-numeric:lining-nums;white-space:nowrap}
+  .price .e{font-size:.72em;font-weight:500;color:var(--gold);margin-left:2px}
+  .price .sep{color:var(--gold-dk);font-weight:300;margin:0 10px}
+
+  .info{margin-top:56px;width:880px;display:grid;grid-template-columns:1fr 1fr 1fr;
+    border-top:1.5px solid rgba(217,180,106,.7);border-bottom:1.5px solid rgba(217,180,106,.7);padding:22px 0}
+  .info div{text-align:center;padding:0 10px}
+  .info div+div{border-left:1px solid rgba(217,180,106,.35)}
+  .info small{display:block;font-family:Commissioner,sans-serif;font-size:15px;font-weight:600;letter-spacing:.38em;color:var(--gold);margin-bottom:8px}
+  .info span{font-size:30px;font-weight:400;color:var(--cream)}
+
+  .bye{margin-top:44px;font-style:italic;font-weight:400;font-size:66px;color:var(--gold-lt);letter-spacing:.005em}
+</style>
+</head>
+<body>
+<div class="poster">
+  <svg class="layer" id="bg" viewBox="0 0 1240 1754" preserveAspectRatio="none"></svg>
+  <div class="frame"></div>
+  <svg class="layer" id="deco" viewBox="0 0 1240 1754"></svg>
+  <div class="content">
+    <div class="eyebrow"><i></i>Χειροποίητες δημιουργίες<i></i></div>
+    <div class="t1">Χριστουγεννιάτικο</div>
+    <div class="t2">Bazaar</div>
+    <svg class="orn" width="520" height="40" viewBox="0 0 520 40">
+      <defs><linearGradient id="gl" x1="0" x2="1"><stop offset="0" stop-color="#d9b46a" stop-opacity="0"/><stop offset="1" stop-color="#d9b46a"/></linearGradient></defs>
+      <rect x="0" y="19.5" width="225" height="1" fill="url(#gl)"/>
+      <rect x="295" y="19.5" width="225" height="1" fill="url(#gl)" transform="rotate(180 407.5 20)"/>
+      <circle cx="232" cy="20" r="2.5" fill="#d9b46a"/><circle cx="288" cy="20" r="2.5" fill="#d9b46a"/>
+      <path id="ostar" fill="#f0d08c"/>
+    </svg>
+    <div class="tag">φτιαγμένες με αγάπη, μία-μία</div>
+    <div class="list" id="list"></div>
+    <div class="info">
+      <div><small>ΠΟΤΕ</small><span id="i-date"></span></div>
+      <div><small>ΩΡΕΣ</small><span id="i-time"></span></div>
+      <div><small>ΠΟΥ</small><span id="i-place"></span></div>
+    </div>
+    <div class="bye">Καλά Χριστούγεννα!</div>
+  </div>
+</div>
+<script src="config.js"></script>
+<script src="common.js"></script>
+<script>
+document.getElementById('ostar').setAttribute('d',star5(260,20,17,7));
+// list
+const fmt=p=>p.split('·').map(s=>s.trim().replace('€','<span class="e">€</span>')).join('<span class="sep">/</span>');
+document.getElementById('list').innerHTML=ITEMS.map(it=>`<div class="row"><span class="name">${it.name}</span>${it.sub?`<span class="sub">${it.sub}</span>`:''}<span class="lead"></span><span class="price">${fmt(it.price)}</span></div>`).join('');
+document.getElementById('i-date').textContent=EVENT.date;
+document.getElementById('i-time').textContent=EVENT.time;
+document.getElementById('i-place').textContent=EVENT.place;
+
+// background: bokeh + film grain
+const bg=document.getElementById('bg'), R=rng(7);
+const defs=el('defs',{},bg);
+const gf=el('filter',{id:'grain',x:0,y:0,width:'100%',height:'100%'},defs);
+el('feTurbulence',{type:'fractalNoise',baseFrequency:'.9',numOctaves:2,seed:3},gf);
+el('feColorMatrix',{type:'saturate',values:0},gf);
+const blur=el('filter',{id:'blur'},defs);el('feGaussianBlur',{stdDeviation:6},blur);
+const bk=el('g',{filter:'url(#blur)'},bg);
+for(let i=0;i<70;i++){const x=R()*1240,y=R()*1754; if(Math.abs(x-620)<330 && y>150 && y<1640) continue;
+  el('circle',{cx:x,cy:y,r:4+R()*16,fill:R()>.3?'#f3c779':'#ffffff',opacity:.05+R()*.18},bk);}
+el('rect',{width:1240,height:1754,filter:'url(#grain)',opacity:.07},bg);
+el('rect',{width:1240,height:1754,fill:'url(#vig)'},bg);
+const vg=el('radialGradient',{id:'vig',cx:.5,cy:.48,r:.75},defs);
+el('stop',{offset:.55,'stop-color':'#000','stop-opacity':0},vg);el('stop',{offset:1,'stop-color':'#000','stop-opacity':.55},vg);
+
+// decoration
+const d=document.getElementById('deco'), D=rng(2024);
+const dd=el('defs',{},d);
+const bg1=el('radialGradient',{id:'berry',cx:.35,cy:.35,r:.75},dd);
+el('stop',{offset:0,'stop-color':'#ff5a5f'},bg1);el('stop',{offset:.6,'stop-color':'#b3121f'},bg1);el('stop',{offset:1,'stop-color':'#5c0610'},bg1);
+const gb=el('radialGradient',{id:'gball',cx:.35,cy:.3,r:.85},dd);
+el('stop',{offset:0,'stop-color':'#fff6d8'},gb);el('stop',{offset:.25,'stop-color':'#f0cf85'},gb);el('stop',{offset:.65,'stop-color':'#a87a30'},gb);el('stop',{offset:1,'stop-color':'#4a3010'},gb);
+const rb=el('radialGradient',{id:'rball',cx:.35,cy:.3,r:.85},dd);
+el('stop',{offset:0,'stop-color':'#ff8a8a'},rb);el('stop',{offset:.3,'stop-color':'#c8162a'},rb);el('stop',{offset:.75,'stop-color':'#6e0812'},rb);el('stop',{offset:1,'stop-color':'#2c0206'},rb);
+const sh=el('filter',{id:'sh',x:'-20%',y:'-20%',width:'140%',height:'140%'},dd);
+el('feDropShadow',{dx:4,dy:8,stdDeviation:8,'flood-color':'#000','flood-opacity':.55},sh);
+
+// hanging baubles (drawn first, branches cover the strings)
+function bauble(x,len,r,fill){
+  const g=el('g',{filter:'url(#sh)'},d);
+  el('line',{x1:x,y1:-10,x2:x,y2:len,stroke:'#d9b46a','stroke-width':1.4,opacity:.8},g);
+  el('rect',{x:x-r*.22,y:len-2,width:r*.44,height:r*.32,rx:2,fill:'#c99a4b'},g);
+  el('circle',{cx:x,cy:len+r*.3+r,r,fill},g);
+  el('ellipse',{cx:x-r*.38,cy:len+r*.3+r*.55,rx:r*.18,ry:r*.28,fill:'#fff',opacity:.55,transform:`rotate(35 ${x-r*.38} ${len+r*.3+r*.55})`},g);
+}
+bauble(122,560,36,'url(#gball)'); bauble(168,640,20,'url(#rball)');
+bauble(1118,580,38,'url(#rball)'); bauble(1080,672,20,'url(#gball)');
+
+function corner(x,y,angs,lens,scale){const g=el('g',{filter:'url(#sh)'},d);angs.forEach((a,i)=>pineBranch(g,x,y,a,lens[i],scale,D));return g}
+const tl=corner(-30,-30,[12,32,52,76],[360,430,400,330],1.05); berries(tl,150,110,5,11,D);
+const tr=corner(1270,-30,[168,148,128,104],[360,430,400,330],1.05); berries(tr,1090,110,5,11,D);
+const bl=corner(-30,1790,[-10,-30,-52,-78],[280,340,320,250],1); berries(bl,140,1650,4,10,D);
+const br=corner(1270,1790,[190,210,232,258],[280,340,320,250],1); berries(br,1100,1650,4,10,D);
+
+// sparkles
+for(let i=0;i<46;i++){const x=70+D()*1100,y=70+D()*1614; if(Math.abs(x-620)<450 && y>140 && y<1650) continue;
+  sparkle(d,x,y,3+D()*9,'#f6dc9c',.35+D()*.6);}
+document.fonts.ready.then(()=>document.body.dataset.ready=1);
+</script>
+</body>
+</html>
